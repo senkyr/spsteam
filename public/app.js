@@ -264,11 +264,13 @@
         return '<option value="' + k + '"' + (k === stav.razeni ? " selected" : "") + ">" + RAZENI[k][0] + "</option>";
       }).join("") + "</select></label></div>" +
       '<div class="vysledky-pocet" id="k-pocet" aria-live="polite"></div><div id="k-seznam"></div></div>' +
-      '<aside class="panel filtry" aria-label="Filtry"><h3>Druh</h3>' + volby("druh", [["", "Vše"], ["hra", "Hry"], ["aplikace", "Aplikace"]]) +
+      '<aside class="panel filtry" aria-label="Filtry"><details id="k-filtry"><summary>Filtry <span id="k-aktivni"></span></summary><h3>Druh</h3>' + volby("druh", [["", "Vše"], ["hra", "Hry"], ["aplikace", "Aplikace"]]) +
       "<h3>Žánr</h3>" + volby("zanr", [["", "Vše"]].concat(zanry.map(function (z) { return [z, velkym(z)]; }))) +
       "<h3>Skupina</h3>" + volby("skupina", [["", "Obě"], ["1", "Skupina 1"], ["2", "Skupina 2"]]) +
       "<h3>Platforma</h3>" + volby("platforma", [["", "Vše"]].concat(platformy.map(function (x) { return [x, x]; }))) +
-      "</aside></div>";
+      "</details></aside></div>";
+    // Na mobilu jsou filtry sbalené, ať výsledky nejsou až pod celou obrazovkou voleb.
+    document.getElementById("k-filtry").open = !window.matchMedia("(max-width: 860px)").matches;
     var seznamEl = document.getElementById("k-seznam"), pocetEl = document.getElementById("k-pocet");
     function prekresli() {
       var vys = hledej(stav.q, HRY).filter(function (h) {
@@ -277,6 +279,8 @@
       });
       if (RAZENI[stav.razeni][1]) vys.sort(RAZENI[stav.razeni][1]);
       pocetEl.textContent = vys.length + " " + sklonuj(vys.length, "výsledek", "výsledky", "výsledků");
+      var aktivni = ["druh", "zanr", "skupina", "platforma"].filter(function (k) { return stav[k]; }).length;
+      document.getElementById("k-aktivni").textContent = aktivni ? "(" + aktivni + ")" : "";
       seznamEl.innerHTML = vys.length ? vys.map(radek).join("") : '<div class="prazdno">Nic takového tu zatím není. Zkus jiné hledání. ☃</div>';
       var q = Object.keys(stav).filter(function (k) { return stav[k]; }).map(function (k) { return k + "=" + encodeURIComponent(stav[k]); }).join("&");
       history.replaceState(null, "", "#/obchod" + (q ? "?" + q : ""));
