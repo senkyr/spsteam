@@ -13,10 +13,13 @@ skupiny 1 a 2, listopad a prosinec 2026). Běží na https://spsteam.onrender.co
 
 ```bash
 python build.py
-git add -A && git commit -m "Aktualizace dat" && git push
+git add -A && git commit -m "Aktualizace dat"
+git -c credential.helper= -c 'credential.helper=!gh auth git-credential' push   # repo nemá vlastní přihlášení, push jde přes gh (účet senkyr)
 ```
 
-Render nasadí push na `main` sám (static site, publish directory `public`, bez build commandu).
+Render (static site `spsteam`, publish directory `public`, bez build commandu) má auto-deploy „On Commit“, ale
+15. 12. 2026 první push po založení nenasadil. Když do minuty nezačne nasazovat, spusť ho v dashboardu: Manual Deploy →
+Deploy latest commit. Nasazeno je, když `https://spsteam.onrender.com/data.js` nese nové `vygenerovano`.
 
 Názvy her, druh, žánr a ikonu obalu drží tabulky `NAZVY` a `ZARAZENI` v `build.py`. Nový projekt bez záznamu v `NAZVY`
 build shodí, aby se na web nedostal kód zadání místo názvu.
