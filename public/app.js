@@ -178,7 +178,10 @@
   var casovac = null;
 
   function stranaDomu() {
-    var top = HRY.filter(function (h) { return h.pocet_hodnoceni >= 3; }).sort(RAZENI.hodnoceni[1]).slice(0, 6);
+    var pripichnute = (D.doporucene || []).map(function (id) { return HRA_PODLE_ID[id]; }).filter(Boolean);
+    var top = pripichnute.concat(HRY.filter(function (h) {
+      return h.pocet_hodnoceni >= 3 && pripichnute.indexOf(h) < 0;
+    }).sort(RAZENI.hodnoceni[1])).slice(0, 6);
     var nejnovejsi = HRY.slice().sort(RAZENI.nejnovejsi[1]).slice(0, 10);
     var hry = HRY.filter(function (h) { return h.druh === "hra"; }).sort(RAZENI.hodnoceni[1]);
     var apky = HRY.filter(function (h) { return h.druh === "aplikace"; }).sort(RAZENI.hodnoceni[1]);

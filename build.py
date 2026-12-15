@@ -57,6 +57,10 @@ ZARAZENI = {
     "Z11": ("hra", "tycoon", "🌿"), "Z13": ("hra", "tycoon", "🥁"),
 }
 
+# Hry připíchnuté na začátek „Doporučujeme“ na titulní stránce, bez ohledu na hodnocení
+# (Jakub 15. 12. 2026: Simulátor čištění vzduchu tam zůstává).
+DOPORUCENE = ["Z11"]
+
 # Screenshoty z release notes (GitHub user-attachments), prohlédnuté ručně.
 SCREENSHOTY = {
     "Z01": ["https://github.com/user-attachments/assets/84906e51-675c-4088-a879-4b8daf94a0c9"],
@@ -201,7 +205,9 @@ def main():
                 "pocet_hodnoceni": len(hv),
                 "screenshoty": [stahni_screenshot(kod, i, u) for i, u in enumerate(SCREENSHOTY.get(kod, []))],
             })
+    podle_kodu = {h["kod"]: h["id"] for h in hry}
     data = {"vygenerovano": datetime.now(timezone.utc).isoformat(timespec="seconds"),
+            "doporucene": [podle_kodu[k] for k in DOPORUCENE],
             "hry": hry, "tymy": list(tymy.values())}
     PUBLIC.mkdir(exist_ok=True)
     (PUBLIC / "data.js").write_text("window.SPSTEAM = " + json.dumps(data, ensure_ascii=False, indent=1) + ";\n",
