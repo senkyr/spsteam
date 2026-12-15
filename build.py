@@ -67,6 +67,10 @@ SCREENSHOTY = {
     "Z06": ["https://github.com/user-attachments/assets/b9ff2dc0-def2-4367-b044-b701a9884d03"],
 }
 
+# Soubory releasu, které web nenabízí: hudba a video nejsou hra a bývají cizí dílo
+# (15. 12. 2026 přibalil Music Player ke hře dvě cizí písně v MP3).
+NENABIZET = re.compile(r"\.(mp3|wav|ogg|flac|m4a|aac|wma|mp4|mkv|avi|mov|webm)$", re.I)
+
 OTAZKY_HRAC = [("srozumitelna", "Srozumitelná"), ("zabavna", "Zábavná"), ("pekna", "Pěkná")]
 OTAZKY_AUTOR = [("co_chtel", "Je to, co chtěl?"), ("spatne", "Co je jinak a špatně"),
                 ("prekonalo", "Co překonalo očekávání"), ("pridat", "Co přidat nebo změnit")]
@@ -179,7 +183,7 @@ def main():
                     continue
                 soubory = [{"jmeno": a["name"], "velikost": a["size"], "url": a["browser_download_url"],
                             "platforma": platforma(a["name"]), "stazeni": a.get("download_count", 0)}
-                           for a in r["assets"]]
+                           for a in r["assets"] if not NENABIZET.search(a["name"])]
                 telo = re.sub(r"<img[^>]*>", "", r.get("body") or "").replace("\r\n", "\n").lstrip("﻿").strip()
                 releasy.append({"tag": r["tag_name"], "jmeno": r.get("name") or r["tag_name"],
                                 "datum": r.get("published_at"), "url": r["html_url"], "poznamky": telo,
