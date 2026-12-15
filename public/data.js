@@ -1,5 +1,5 @@
 window.SPSTEAM = {
- "vygenerovano": "2026-12-15T10:16:51+00:00",
+ "vygenerovano": "2026-12-15T10:39:35+00:00",
  "doporucene": [
   "simulator-cisteni-vzduchu"
  ],
@@ -31,7 +31,7 @@ window.SPSTEAM = {
       "velikost": 14260485,
       "url": "https://github.com/KrocilV25/Z28-Conwayova-hra-ivota/releases/download/simulator/ConwayGameOfLife.exe",
       "platforma": "Windows",
-      "stazeni": 4
+      "stazeni": 13
      }
     ]
    },
@@ -48,7 +48,7 @@ window.SPSTEAM = {
        "velikost": 14260485,
        "url": "https://github.com/KrocilV25/Z28-Conwayova-hra-ivota/releases/download/simulator/ConwayGameOfLife.exe",
        "platforma": "Windows",
-       "stazeni": 4
+       "stazeni": 13
       }
      ]
     },
@@ -64,7 +64,7 @@ window.SPSTEAM = {
        "velikost": 15977412,
        "url": "https://github.com/KrocilV25/Z28-Conwayova-hra-ivota/releases/download/Life/ConwayGameOfLife.exe",
        "platforma": "Windows",
-       "stazeni": 101
+       "stazeni": 109
       }
      ]
     }
@@ -72,7 +72,7 @@ window.SPSTEAM = {
    "platformy": [
     "Windows"
    ],
-   "stazeni": 105,
+   "stazeni": 122,
    "recenze": [
     {
      "role": "hrac",
@@ -126,6 +126,29 @@ window.SPSTEAM = {
      "hvezdy": 5.0,
      "citat": "tato hra asi vznikla za dobrým účelem a mně se líbí velice.",
      "odpovedi": [],
+     "datum": "2026-12-15",
+     "verze": null,
+     "problem": false
+    },
+    {
+     "role": "autor",
+     "kdo": null,
+     "hvezdy": 5.0,
+     "citat": "nic všechno je vpořádku",
+     "odpovedi": [
+      [
+       "Co je jinak a špatně",
+       "nic všechno je vpořádku"
+      ],
+      [
+       "Co překonalo očekávání",
+       "speciální nástroje"
+      ],
+      [
+       "Co přidat nebo změnit",
+       "vše uz je pridané"
+      ]
+     ],
      "datum": "2026-12-15",
      "verze": null,
      "problem": false
@@ -316,8 +339,8 @@ window.SPSTEAM = {
      "problem": false
     }
    ],
-   "hodnoceni": 3.82,
-   "pocet_hodnoceni": 11,
+   "hodnoceni": 3.92,
+   "pocet_hodnoceni": 12,
    "screenshoty": []
   },
   {
@@ -347,11 +370,19 @@ window.SPSTEAM = {
       "velikost": 16012905,
       "url": "https://github.com/konecnym25/Zombie-Survival/releases/download/Survival/ZombieSurvival.exe",
       "platforma": "Windows",
-      "stazeni": 95
+      "stazeni": 102
      }
     ]
    },
    "releasy": [
+    {
+     "tag": "Zombie",
+     "jmeno": "Zombie Survival 1.1.0",
+     "datum": "2026-12-15T10:28:02Z",
+     "url": "https://github.com/konecnym25/Zombie-Survival/releases/tag/Zombie",
+     "poznamky": "DLC na tu nejlepší hru všech dob.",
+     "soubory": []
+    },
     {
      "tag": "Survival",
      "jmeno": "Zombie Survival",
@@ -364,7 +395,7 @@ window.SPSTEAM = {
        "velikost": 16012905,
        "url": "https://github.com/konecnym25/Zombie-Survival/releases/download/Survival/ZombieSurvival.exe",
        "platforma": "Windows",
-       "stazeni": 95
+       "stazeni": 102
       }
      ]
     }
@@ -372,7 +403,7 @@ window.SPSTEAM = {
    "platformy": [
     "Windows"
    ],
-   "stazeni": 95,
+   "stazeni": 102,
    "recenze": [
     {
      "role": "autor",
@@ -663,7 +694,7 @@ window.SPSTEAM = {
       "velikost": 11347142,
       "url": "https://github.com/kasmanf25/Schranka_Ram/releases/download/latest/SchrankaRam.exe",
       "platforma": "Windows",
-      "stazeni": 89
+      "stazeni": 97
      }
     ]
    },
@@ -680,7 +711,7 @@ window.SPSTEAM = {
        "velikost": 11347142,
        "url": "https://github.com/kasmanf25/Schranka_Ram/releases/download/latest/SchrankaRam.exe",
        "platforma": "Windows",
-       "stazeni": 89
+       "stazeni": 97
       }
      ]
     }
@@ -688,7 +719,7 @@ window.SPSTEAM = {
    "platformy": [
     "Windows"
    ],
-   "stazeni": 89,
+   "stazeni": 97,
    "recenze": [
     {
      "role": "hrac",
@@ -936,7 +967,7 @@ window.SPSTEAM = {
       "velikost": 49002269,
       "url": "https://github.com/kasmanf25/Rubiks-cube-solver/releases/download/v2.0.0/RubiksCubeSolver.exe",
       "platforma": "Windows",
-      "stazeni": 28
+      "stazeni": 37
      }
     ]
    },
@@ -953,7 +984,7 @@ window.SPSTEAM = {
        "velikost": 49002269,
        "url": "https://github.com/kasmanf25/Rubiks-cube-solver/releases/download/v2.0.0/RubiksCubeSolver.exe",
        "platforma": "Windows",
-       "stazeni": 28
+       "stazeni": 37
       }
      ]
     },
@@ -969,7 +1000,7 @@ window.SPSTEAM = {
        "velikost": 45175941,
        "url": "https://github.com/kasmanf25/Rubiks-cube-solver/releases/download/v1.0.0/RubiksCubeSolver.exe",
        "platforma": "Windows",
-       "stazeni": 89
+       "stazeni": 96
       }
      ]
     }
@@ -977,7 +1008,7 @@ window.SPSTEAM = {
    "platformy": [
     "Windows"
    ],
-   "stazeni": 117,
+   "stazeni": 133,
    "recenze": [
     {
      "role": "autor",
@@ -1282,14 +1313,14 @@ window.SPSTEAM = {
       "velikost": 15794626,
       "url": "https://github.com/lubinao25/AlchymistovaDilna/releases/download/V1.0.1/AlchymistovaDilna-windows.zip",
       "platforma": "Windows",
-      "stazeni": 0
+      "stazeni": 8
      },
      {
       "jmeno": "AlchymistovaDilna.exe",
       "velikost": 15996188,
       "url": "https://github.com/lubinao25/AlchymistovaDilna/releases/download/V1.0.1/AlchymistovaDilna.exe",
       "platforma": "Windows",
-      "stazeni": 0
+      "stazeni": 2
      }
     ]
    },
@@ -1306,14 +1337,14 @@ window.SPSTEAM = {
        "velikost": 15794626,
        "url": "https://github.com/lubinao25/AlchymistovaDilna/releases/download/V1.0.1/AlchymistovaDilna-windows.zip",
        "platforma": "Windows",
-       "stazeni": 0
+       "stazeni": 8
       },
       {
        "jmeno": "AlchymistovaDilna.exe",
        "velikost": 15996188,
        "url": "https://github.com/lubinao25/AlchymistovaDilna/releases/download/V1.0.1/AlchymistovaDilna.exe",
        "platforma": "Windows",
-       "stazeni": 0
+       "stazeni": 2
       }
      ]
     },
@@ -1329,7 +1360,7 @@ window.SPSTEAM = {
        "velikost": 15980955,
        "url": "https://github.com/lubinao25/AlchymistovaDilna/releases/download/Release/AlchymistovaDilna.exe",
        "platforma": "Windows",
-       "stazeni": 88
+       "stazeni": 98
       }
      ]
     }
@@ -1337,7 +1368,7 @@ window.SPSTEAM = {
    "platformy": [
     "Windows"
    ],
-   "stazeni": 88,
+   "stazeni": 108,
    "recenze": [
     {
      "role": "hrac",
@@ -1388,6 +1419,29 @@ window.SPSTEAM = {
      "hvezdy": 0.0,
      "citat": "tato hra stala zbytenčné tokeny, které mohli být dané na lepší učel",
      "odpovedi": [],
+     "datum": "2026-12-15",
+     "verze": "Release",
+     "problem": false
+    },
+    {
+     "role": "autor",
+     "kdo": null,
+     "hvezdy": 5.0,
+     "citat": "Ano",
+     "odpovedi": [
+      [
+       "Co je jinak a špatně",
+       "Nic"
+      ],
+      [
+       "Co překonalo očekávání",
+       "Nic"
+      ],
+      [
+       "Co přidat nebo změnit",
+       "Nic"
+      ]
+     ],
      "datum": "2026-12-15",
      "verze": "Release",
      "problem": false
@@ -1555,8 +1609,8 @@ window.SPSTEAM = {
      "problem": false
     }
    ],
-   "hodnoceni": 2.23,
-   "pocet_hodnoceni": 11,
+   "hodnoceni": 2.46,
+   "pocet_hodnoceni": 12,
    "screenshoty": []
   },
   {
@@ -1586,7 +1640,7 @@ window.SPSTEAM = {
       "velikost": 78383581,
       "url": "https://github.com/lubinao25/3DVoxelchess/releases/download/V1.0.1/VoxelChess.Game.exe",
       "platforma": "Windows",
-      "stazeni": 32
+      "stazeni": 41
      }
     ]
    },
@@ -1603,7 +1657,7 @@ window.SPSTEAM = {
        "velikost": 78383581,
        "url": "https://github.com/lubinao25/3DVoxelchess/releases/download/V1.0.1/VoxelChess.Game.exe",
        "platforma": "Windows",
-       "stazeni": 32
+       "stazeni": 41
       }
      ]
     },
@@ -1619,7 +1673,7 @@ window.SPSTEAM = {
        "velikost": 162304,
        "url": "https://github.com/lubinao25/3DVoxelchess/releases/download/Release/VoxelChess.Game.exe",
        "platforma": "Windows",
-       "stazeni": 85
+       "stazeni": 92
       }
      ]
     }
@@ -1627,7 +1681,7 @@ window.SPSTEAM = {
    "platformy": [
     "Windows"
    ],
-   "stazeni": 117,
+   "stazeni": 133,
    "recenze": [
     {
      "role": "hrac",
@@ -1714,6 +1768,16 @@ window.SPSTEAM = {
        "ano"
       ]
      ],
+     "datum": "2026-12-15",
+     "verze": "V1.0.1",
+     "problem": false
+    },
+    {
+     "role": "autor",
+     "kdo": null,
+     "hvezdy": null,
+     "citat": "jde to uz spustit, jinak je to stejne... nic se tam nezmenilo",
+     "odpovedi": [],
      "datum": "2026-12-15",
      "verze": "V1.0.1",
      "problem": false
@@ -1865,14 +1929,14 @@ window.SPSTEAM = {
       "velikost": 286773291,
       "url": "https://github.com/kupecj25/Zvukov-editor/releases/download/v0.3.0/Z18-Studio-win-arm64.exe",
       "platforma": "Windows",
-      "stazeni": 2
+      "stazeni": 11
      },
      {
       "jmeno": "Z18-Studio-win-x64.exe",
       "velikost": 290619972,
       "url": "https://github.com/kupecj25/Zvukov-editor/releases/download/v0.3.0/Z18-Studio-win-x64.exe",
       "platforma": "Windows",
-      "stazeni": 0
+      "stazeni": 5
      }
     ]
    },
@@ -1889,14 +1953,14 @@ window.SPSTEAM = {
        "velikost": 286773291,
        "url": "https://github.com/kupecj25/Zvukov-editor/releases/download/v0.3.0/Z18-Studio-win-arm64.exe",
        "platforma": "Windows",
-       "stazeni": 2
+       "stazeni": 11
       },
       {
        "jmeno": "Z18-Studio-win-x64.exe",
        "velikost": 290619972,
        "url": "https://github.com/kupecj25/Zvukov-editor/releases/download/v0.3.0/Z18-Studio-win-x64.exe",
        "platforma": "Windows",
-       "stazeni": 0
+       "stazeni": 5
       }
      ]
     },
@@ -1919,7 +1983,7 @@ window.SPSTEAM = {
        "velikost": 286768972,
        "url": "https://github.com/kupecj25/Zvukov-editor/releases/download/v0.2.0/Z18-Studio-win-arm64.exe",
        "platforma": "Windows",
-       "stazeni": 82
+       "stazeni": 90
       },
       {
        "jmeno": "Z18-Studio-win-x64.exe",
@@ -1934,7 +1998,7 @@ window.SPSTEAM = {
    "platformy": [
     "Windows"
    ],
-   "stazeni": 99,
+   "stazeni": 121,
    "recenze": [
     {
      "role": "hrac",
@@ -2010,6 +2074,16 @@ window.SPSTEAM = {
      "odpovedi": [],
      "datum": "2026-12-15",
      "verze": "v0.2.0",
+     "problem": false
+    },
+    {
+     "role": "hrac",
+     "kdo": null,
+     "hvezdy": null,
+     "citat": "nerozumím hudbě tak nemužu hodnotit",
+     "odpovedi": [],
+     "datum": "2026-12-15",
+     "verze": "v0.3.0",
      "problem": false
     },
     {
@@ -2156,7 +2230,7 @@ window.SPSTEAM = {
       "velikost": 42379418,
       "url": "https://github.com/kupecj25/Chcete-byt-milion-em/releases/download/v1/Milionar-1.0.0-Windows-x64.zip",
       "platforma": "Windows",
-      "stazeni": 89
+      "stazeni": 97
      },
      {
       "jmeno": "Milionar-1.0.0.zip",
@@ -2180,7 +2254,7 @@ window.SPSTEAM = {
        "velikost": 42379418,
        "url": "https://github.com/kupecj25/Chcete-byt-milion-em/releases/download/v1/Milionar-1.0.0-Windows-x64.zip",
        "platforma": "Windows",
-       "stazeni": 89
+       "stazeni": 97
       },
       {
        "jmeno": "Milionar-1.0.0.zip",
@@ -2195,7 +2269,7 @@ window.SPSTEAM = {
    "platformy": [
     "Windows"
    ],
-   "stazeni": 91,
+   "stazeni": 99,
    "recenze": [
     {
      "role": "hrac",
@@ -2443,21 +2517,21 @@ window.SPSTEAM = {
       "velikost": 16270026,
       "url": "https://github.com/jarkovskym25/Z-16_Music_player/releases/download/v1.1.0/main.exe",
       "platforma": "Windows",
-      "stazeni": 0
+      "stazeni": 10
      },
      {
       "jmeno": "Never.gonna.give.you.up.mp3",
       "velikost": 9513795,
       "url": "https://github.com/jarkovskym25/Z-16_Music_player/releases/download/v1.1.0/Never.gonna.give.you.up.mp3",
       "platforma": null,
-      "stazeni": 0
+      "stazeni": 2
      },
      {
       "jmeno": "Ultimate.Denzel.Curry.mp3",
       "velikost": 3011950,
       "url": "https://github.com/jarkovskym25/Z-16_Music_player/releases/download/v1.1.0/Ultimate.Denzel.Curry.mp3",
       "platforma": null,
-      "stazeni": 0
+      "stazeni": 2
      }
     ]
    },
@@ -2474,21 +2548,21 @@ window.SPSTEAM = {
        "velikost": 16270026,
        "url": "https://github.com/jarkovskym25/Z-16_Music_player/releases/download/v1.1.0/main.exe",
        "platforma": "Windows",
-       "stazeni": 0
+       "stazeni": 10
       },
       {
        "jmeno": "Never.gonna.give.you.up.mp3",
        "velikost": 9513795,
        "url": "https://github.com/jarkovskym25/Z-16_Music_player/releases/download/v1.1.0/Never.gonna.give.you.up.mp3",
        "platforma": null,
-       "stazeni": 0
+       "stazeni": 2
       },
       {
        "jmeno": "Ultimate.Denzel.Curry.mp3",
        "velikost": 3011950,
        "url": "https://github.com/jarkovskym25/Z-16_Music_player/releases/download/v1.1.0/Ultimate.Denzel.Curry.mp3",
        "platforma": null,
-       "stazeni": 0
+       "stazeni": 2
       }
      ]
     },
@@ -2504,7 +2578,7 @@ window.SPSTEAM = {
        "velikost": 13541420,
        "url": "https://github.com/jarkovskym25/Z-16_Music_player/releases/download/v1.0.0/main.exe",
        "platforma": "Windows",
-       "stazeni": 76
+       "stazeni": 83
       }
      ]
     }
@@ -2512,7 +2586,7 @@ window.SPSTEAM = {
    "platformy": [
     "Windows"
    ],
-   "stazeni": 76,
+   "stazeni": 97,
    "recenze": [
     {
      "role": "hrac",
@@ -2677,7 +2751,7 @@ window.SPSTEAM = {
       "velikost": 5542652,
       "url": "https://github.com/duchatschm25/Z17-h-d-n-k-du/releases/download/v1.1.0/hry.exe",
       "platforma": "Windows",
-      "stazeni": 15
+      "stazeni": 22
      }
     ]
    },
@@ -2694,7 +2768,7 @@ window.SPSTEAM = {
        "velikost": 5542652,
        "url": "https://github.com/duchatschm25/Z17-h-d-n-k-du/releases/download/v1.1.0/hry.exe",
        "platforma": "Windows",
-       "stazeni": 15
+       "stazeni": 22
       }
      ]
     },
@@ -2710,7 +2784,7 @@ window.SPSTEAM = {
        "velikost": 5542342,
        "url": "https://github.com/duchatschm25/Z17-h-d-n-k-du/releases/download/v1.0.0/hry.exe",
        "platforma": "Windows",
-       "stazeni": 72
+       "stazeni": 79
       },
       {
        "jmeno": "hry.py",
@@ -2725,7 +2799,7 @@ window.SPSTEAM = {
    "platformy": [
     "Windows"
    ],
-   "stazeni": 91,
+   "stazeni": 105,
    "recenze": [
     {
      "role": "hrac",
@@ -3016,7 +3090,7 @@ window.SPSTEAM = {
       "velikost": 23824637,
       "url": "https://github.com/maissnerl25/2.EP-sk1-23-pepuv-obchod/releases/download/v1.0.0/JosefuvObchod.exe",
       "platforma": "Windows",
-      "stazeni": 70
+      "stazeni": 78
      }
     ]
    },
@@ -3033,7 +3107,7 @@ window.SPSTEAM = {
        "velikost": 23824637,
        "url": "https://github.com/maissnerl25/2.EP-sk1-23-pepuv-obchod/releases/download/v1.0.0/JosefuvObchod.exe",
        "platforma": "Windows",
-       "stazeni": 70
+       "stazeni": 78
       }
      ]
     }
@@ -3041,7 +3115,7 @@ window.SPSTEAM = {
    "platformy": [
     "Windows"
    ],
-   "stazeni": 70,
+   "stazeni": 78,
    "recenze": [
     {
      "role": "hrac",
@@ -3127,6 +3201,39 @@ window.SPSTEAM = {
      "kdo": null,
      "hvezdy": 4.0,
      "citat": "Ze začátku jsem nechápal game play",
+     "odpovedi": [],
+     "datum": "2026-12-15",
+     "verze": "v1.0.0",
+     "problem": false
+    },
+    {
+     "role": "autor",
+     "kdo": null,
+     "hvezdy": 1.5,
+     "citat": "špatně je že hned tě to dá do obchodu a taky že nevíš co máš vlastně dělat",
+     "odpovedi": [
+      [
+       "Co je jinak a špatně",
+       "špatně je že hned tě to dá do obchodu a taky že nevíš co máš vlastně dělat"
+      ],
+      [
+       "Co překonalo očekávání",
+       "nic"
+      ],
+      [
+       "Co přidat nebo změnit",
+       "všechno co mám v hlavě"
+      ]
+     ],
+     "datum": "2026-12-15",
+     "verze": "v1.0.0",
+     "problem": false
+    },
+    {
+     "role": "hrac",
+     "kdo": null,
+     "hvezdy": 5.0,
+     "citat": "Ano líbí se mi její design, zábavné,",
      "odpovedi": [],
      "datum": "2026-12-15",
      "verze": "v1.0.0",
@@ -3225,8 +3332,8 @@ window.SPSTEAM = {
      "problem": false
     }
    ],
-   "hodnoceni": 4.33,
-   "pocet_hodnoceni": 9,
+   "hodnoceni": 4.14,
+   "pocet_hodnoceni": 11,
    "screenshoty": []
   },
   {
@@ -3256,7 +3363,7 @@ window.SPSTEAM = {
       "velikost": 47297641,
       "url": "https://github.com/Dostalj25/2.ep-sk1-25-monitor-aktivity/releases/download/app/MonitorAktivity.exe",
       "platforma": "Windows",
-      "stazeni": 64
+      "stazeni": 73
      },
      {
       "jmeno": "Monitor.aktivity.Apple.Silicon.app.zip",
@@ -3287,7 +3394,7 @@ window.SPSTEAM = {
        "velikost": 47297641,
        "url": "https://github.com/Dostalj25/2.ep-sk1-25-monitor-aktivity/releases/download/app/MonitorAktivity.exe",
        "platforma": "Windows",
-       "stazeni": 64
+       "stazeni": 73
       },
       {
        "jmeno": "Monitor.aktivity.Apple.Silicon.app.zip",
@@ -3310,7 +3417,7 @@ window.SPSTEAM = {
     "Windows",
     "macOS"
    ],
-   "stazeni": 66,
+   "stazeni": 75,
    "recenze": [
     {
      "role": "hrac",
@@ -3417,6 +3524,62 @@ window.SPSTEAM = {
     {
      "role": "hrac",
      "kdo": null,
+     "hvezdy": 4.0,
+     "citat": "preferuju windows",
+     "odpovedi": [
+      [
+       "Srozumitelná",
+       "ano"
+      ],
+      [
+       "Zábavná",
+       "ne"
+      ],
+      [
+       "Pěkná",
+       "ujde"
+      ]
+     ],
+     "datum": "2026-12-15",
+     "verze": "app",
+     "problem": false
+    },
+    {
+     "role": "hrac",
+     "kdo": null,
+     "hvezdy": 2.0,
+     "citat": "je to lepší než základní Windows správce úloh",
+     "odpovedi": [
+      [
+       "Srozumitelná",
+       "ano"
+      ],
+      [
+       "Zábavná",
+       "není to zabavné protože to není hra"
+      ],
+      [
+       "Pěkná",
+       "je to hezké"
+      ]
+     ],
+     "datum": "2026-12-15",
+     "verze": "app",
+     "problem": false
+    },
+    {
+     "role": "hrac",
+     "kdo": null,
+     "hvezdy": 5.0,
+     "citat": "baví mě jak se grafy pohybují, líbí se mi její design od Clauda,",
+     "odpovedi": [],
+     "datum": "2026-12-15",
+     "verze": "app",
+     "problem": false
+    },
+    {
+     "role": "hrac",
+     "kdo": null,
      "hvezdy": 5.0,
      "citat": "je dokonce přehlednější jak task manager od windows",
      "odpovedi": [
@@ -3471,8 +3634,8 @@ window.SPSTEAM = {
      "problem": false
     }
    ],
-   "hodnoceni": 4.38,
-   "pocet_hodnoceni": 8,
+   "hodnoceni": 4.18,
+   "pocet_hodnoceni": 11,
    "screenshoty": []
   },
   {
@@ -3502,7 +3665,7 @@ window.SPSTEAM = {
       "velikost": 12517630,
       "url": "https://github.com/kabrtj25/deskBuddy/releases/download/v1.0.0/deskBuddy.exe",
       "platforma": "Windows",
-      "stazeni": 94
+      "stazeni": 101
      }
     ]
    },
@@ -3519,7 +3682,7 @@ window.SPSTEAM = {
        "velikost": 12517630,
        "url": "https://github.com/kabrtj25/deskBuddy/releases/download/v1.0.0/deskBuddy.exe",
        "platforma": "Windows",
-       "stazeni": 94
+       "stazeni": 101
       }
      ]
     }
@@ -3527,7 +3690,7 @@ window.SPSTEAM = {
    "platformy": [
     "Windows"
    ],
-   "stazeni": 94,
+   "stazeni": 101,
    "recenze": [
     {
      "role": "hrac",
@@ -3756,35 +3919,35 @@ window.SPSTEAM = {
    "repo": "lorencm25/logaritmy",
    "popis": "",
    "release": {
-    "tag": "1.0.3",
-    "jmeno": "logaritmy",
+    "tag": "2.0.0",
+    "jmeno": "Logaritmy",
     "datum": "2026-12-01T09:57:37Z",
-    "url": "https://github.com/lorencm25/logaritmy/releases/tag/1.0.3",
+    "url": "https://github.com/lorencm25/logaritmy/releases/tag/2.0.0",
     "poznamky": "Program co dokáže vypočítat  jednoduché logaritmy",
     "soubory": [
      {
       "jmeno": "Logaritmy.exe",
       "velikost": 10144097,
-      "url": "https://github.com/lorencm25/logaritmy/releases/download/1.0.3/Logaritmy.exe",
+      "url": "https://github.com/lorencm25/logaritmy/releases/download/2.0.0/Logaritmy.exe",
       "platforma": "Windows",
-      "stazeni": 43
+      "stazeni": 50
      }
     ]
    },
    "releasy": [
     {
-     "tag": "1.0.3",
-     "jmeno": "logaritmy",
+     "tag": "2.0.0",
+     "jmeno": "Logaritmy",
      "datum": "2026-12-01T09:57:37Z",
-     "url": "https://github.com/lorencm25/logaritmy/releases/tag/1.0.3",
+     "url": "https://github.com/lorencm25/logaritmy/releases/tag/2.0.0",
      "poznamky": "Program co dokáže vypočítat  jednoduché logaritmy",
      "soubory": [
       {
        "jmeno": "Logaritmy.exe",
        "velikost": 10144097,
-       "url": "https://github.com/lorencm25/logaritmy/releases/download/1.0.3/Logaritmy.exe",
+       "url": "https://github.com/lorencm25/logaritmy/releases/download/2.0.0/Logaritmy.exe",
        "platforma": "Windows",
-       "stazeni": 43
+       "stazeni": 50
       }
      ]
     }
@@ -3792,7 +3955,7 @@ window.SPSTEAM = {
    "platformy": [
     "Windows"
    ],
-   "stazeni": 43,
+   "stazeni": 50,
    "recenze": [
     {
      "role": "autor",
@@ -3833,6 +3996,29 @@ window.SPSTEAM = {
      "hvezdy": 2.0,
      "citat": "nechápu nemám dostatečnou inteligenci",
      "odpovedi": [],
+     "datum": "2026-12-15",
+     "verze": "1.0.3",
+     "problem": false
+    },
+    {
+     "role": "hrac",
+     "kdo": null,
+     "hvezdy": 4.0,
+     "citat": "aplikace je prehledna a funkcni",
+     "odpovedi": [
+      [
+       "Srozumitelná",
+       "aplikace je srozumitelna"
+      ],
+      [
+       "Zábavná",
+       "je to  normlani pouziti aplikace, nemuzu hodnotit zda je to zabavne"
+      ],
+      [
+       "Pěkná",
+       "je to prehledne a celkem pekne"
+      ]
+     ],
      "datum": "2026-12-15",
      "verze": "1.0.3",
      "problem": false
@@ -3974,8 +4160,8 @@ window.SPSTEAM = {
      "problem": false
     }
    ],
-   "hodnoceni": 2.93,
-   "pocet_hodnoceni": 9,
+   "hodnoceni": 3.04,
+   "pocet_hodnoceni": 10,
    "screenshoty": []
   },
   {
@@ -5620,7 +5806,7 @@ window.SPSTEAM = {
       "velikost": 26492744,
       "url": "https://github.com/Vanousek29/waterflow/releases/download/v.1.0.2/VodniHra.exe",
       "platforma": "Windows",
-      "stazeni": 71
+      "stazeni": 72
      }
     ]
    },
@@ -5637,7 +5823,7 @@ window.SPSTEAM = {
        "velikost": 26492744,
        "url": "https://github.com/Vanousek29/waterflow/releases/download/v.1.0.2/VodniHra.exe",
        "platforma": "Windows",
-       "stazeni": 71
+       "stazeni": 72
       }
      ]
     },
@@ -5669,7 +5855,7 @@ window.SPSTEAM = {
    "platformy": [
     "Windows"
    ],
-   "stazeni": 170,
+   "stazeni": 171,
    "recenze": [
     {
      "role": "hrac",
@@ -6513,7 +6699,7 @@ window.SPSTEAM = {
       "velikost": 35484176,
       "url": "https://github.com/pjentakf25/penalty-shootouts-/releases/download/v1.1.0/PenaltyShootout-mac-apple-silicon.zip",
       "platforma": "macOS",
-      "stazeni": 4
+      "stazeni": 5
      },
      {
       "jmeno": "PenaltyShootout-mac-intel.zip",
@@ -6527,7 +6713,7 @@ window.SPSTEAM = {
       "velikost": 37134450,
       "url": "https://github.com/pjentakf25/penalty-shootouts-/releases/download/v1.1.0/PenaltyShootout-win-x64.zip",
       "platforma": "Windows",
-      "stazeni": 1
+      "stazeni": 2
      }
     ]
    },
@@ -6544,7 +6730,7 @@ window.SPSTEAM = {
        "velikost": 35484176,
        "url": "https://github.com/pjentakf25/penalty-shootouts-/releases/download/v1.1.0/PenaltyShootout-mac-apple-silicon.zip",
        "platforma": "macOS",
-       "stazeni": 4
+       "stazeni": 5
       },
       {
        "jmeno": "PenaltyShootout-mac-intel.zip",
@@ -6558,7 +6744,7 @@ window.SPSTEAM = {
        "velikost": 37134450,
        "url": "https://github.com/pjentakf25/penalty-shootouts-/releases/download/v1.1.0/PenaltyShootout-win-x64.zip",
        "platforma": "Windows",
-       "stazeni": 1
+       "stazeni": 2
       }
      ]
     },
@@ -6583,7 +6769,7 @@ window.SPSTEAM = {
     "Windows",
     "macOS"
    ],
-   "stazeni": 110,
+   "stazeni": 112,
    "recenze": [
     {
      "role": "hrac",
@@ -7771,7 +7957,7 @@ window.SPSTEAM = {
       "velikost": 53436870,
       "url": "https://github.com/vitm25/Simulator-cisteni-vzduchu/releases/download/v1.1.0/SimulatorCisteniVzduchu.exe",
       "platforma": "Windows",
-      "stazeni": 29
+      "stazeni": 31
      }
     ]
    },
@@ -7788,7 +7974,7 @@ window.SPSTEAM = {
        "velikost": 53436870,
        "url": "https://github.com/vitm25/Simulator-cisteni-vzduchu/releases/download/v1.1.0/SimulatorCisteniVzduchu.exe",
        "platforma": "Windows",
-       "stazeni": 29
+       "stazeni": 31
       }
      ]
     },
@@ -7812,7 +7998,7 @@ window.SPSTEAM = {
    "platformy": [
     "Windows"
    ],
-   "stazeni": 133,
+   "stazeni": 135,
    "recenze": [
     {
      "role": "hrac",
