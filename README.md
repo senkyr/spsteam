@@ -17,9 +17,13 @@ git add -A && git commit -m "Aktualizace dat"
 git -c credential.helper= -c 'credential.helper=!gh auth git-credential' push   # repo nemá vlastní přihlášení, push jde přes gh (účet senkyr)
 ```
 
-Render (static site `spsteam`, publish directory `public`, bez build commandu) má auto-deploy „On Commit“, ale
-15. 12. 2026 první push po založení nenasadil. Když do minuty nezačne nasazovat, spusť ho v dashboardu: Manual Deploy →
-Deploy latest commit. Nasazeno je, když `https://spsteam.onrender.com/data.js` nese nové `vygenerovano`.
+Na web se nic nedostane samo: nové releasy a recenze se objeví až po buildu a nasazení, a to je záměr (Jakub 15. 12. 2026,
+aby se tam nic nevloudilo bez jeho vědomí). Před pushem proto projdi, co build změnil (verze, nové recenze), a nasazení
+spusť v dashboardu Renderu (static site `spsteam`, publish directory `public`, bez build commandu): Manual Deploy →
+Deploy latest commit. Auto-deploy „On Commit“ je v nastavení zapnutý, ale push nenasadí. Nasazeno je, když
+`https://spsteam.onrender.com/data.js` nese nové `vygenerovano`.
+
+Build nenabízí hudbu a video z releasů (`NENABIZET` v `build.py`) a recenze označené v datech jako závadné vynechá.
 
 Názvy her, druh, žánr a ikonu obalu drží tabulky `NAZVY` a `ZARAZENI` v `build.py`. Nový projekt bez záznamu v `NAZVY`
 build shodí, aby se na web nedostal kód zadání místo názvu.
