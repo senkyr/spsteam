@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="cs" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SPŠteam</title>
+<meta name="description" content="SPŠteam: obchod s hrami a aplikacemi studentů 2.EP, SPŠ Trutnov. Všechno zdarma.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<script>
+  (function () {
+    var t = localStorage.getItem("spsteam-tema");
+    document.documentElement.dataset.theme = t === "light" ? "light" : "dark";
+  })();
+</script>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="snih" aria-hidden="true"></canvas>
+<header class="hlavicka">
+  <div class="svetla" aria-hidden="true"></div>
+  <div class="hlavicka-obsah">
+    <a class="logo" href="#/" aria-label="SPŠteam, domů">
+      <span class="logo-ikona" aria-hidden="true">❄</span><span class="logo-text">SPŠ<b>team</b></span>
+    </a>
+    <nav class="menu" aria-label="Hlavní menu">
+      <a href="#/" data-nav="domu">Obchod</a>
+      <a href="#/obchod" data-nav="obchod">Procházet</a>
+      <a href="#/tymy" data-nav="tymy">Vývojáři</a>
+    </nav>
+    <form class="hledani" role="search" id="hledani-form">
+      <input type="search" id="hledani" placeholder="Hledat hry, týmy, žánry…" aria-label="Hledat" autocomplete="off">
+      <button type="submit" aria-label="Hledat">🔍</button>
+    </form>
+    <div class="prepinace">
+      <button type="button" id="prepni-snih" class="ikona-btn" title="Sníh">❄</button>
+      <button type="button" id="prepni-tema" class="ikona-btn" title="Světlé / tmavé téma">☀</button>
+    </div>
+  </div>
+</header>
+<main id="obsah" tabindex="-1"></main>
+<footer class="paticka" id="paticka"></footer>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
