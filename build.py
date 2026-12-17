@@ -7,6 +7,12 @@
   vyuka/trida-2ep/experiment-sk1/zadani-dodatecna/*.txt   dodatečná zadání Z28, Z29
   GitHub API (gh, aktivní účet)                           releasy a soubory ke stažení
 
+a pololetní projekty dvojic (POLOLETI, podzim 2026, skupina 2):
+  Work/vyuka/predmety/vyvoj/projekty/trida-2ep/_rezie/config.json   členové týmu, skupina
+  Work/.../trida-2ep/zamer/projekt-2ep-tNN/projekt-2ep-tNN.md       featury z pitche
+  GitHub API: release v privátním repu sps-trutnov-eps/projekt-2ep-tNN (název, datum, poznámky)
+  a jeho zrcadlo v releasu veřejného repa senkyr/spsteam (soubory ke stažení, počet stažení)
+
 Píše public/data.js (window.SPSTEAM = {...}) a kopíruje screenshoty do public/img/.
 
 Recenzenti se na veřejný web nedostávají jménem (JMENA_RECENZENTU), recenze označené
@@ -56,6 +62,38 @@ ZARAZENI = {
     "Z14": ("aplikace", "produktivita", "📅"), "Z09": ("aplikace", "hudba", "🎧"), "Z10": ("hra", "sandbox", "⛏️"),
     "Z11": ("hra", "tycoon", "🌿"), "Z13": ("hra", "tycoon", "🥁"),
 }
+
+# Pololetní projekty dvojic (podzim 2026, Jakub 17. 12. 2026): vlastní téma z pitche, bez námětu,
+# recenzí a hodnocení. Repa jsou privátní, soubory ke stažení proto web nabízí ze zrcadla:
+# release `ZRCADLO_REPO` s tagem `<repo>-<tag>` nese přesně ty přílohy, které Jakub ten den sebral.
+# Web ukazuje jen release uvedený tady (nejnovější vydaný v den sběru); novější se na web dostane
+# až novým zrcadlem a úpravou tagu.
+# repo: (tag releasu, název na webu, druh, žánr, ikona, popis z pitche)
+POLOLETI = {
+    "projekt-2ep-t01": ("1.0.0", "Mistwatch", "hra", "survival", "🗼",
+                        "Survival v nekonečné mlze: vybuduj a braň základnu kolem majáku, s lucernou vyrážej "
+                        "pro suroviny a vrať se včas před dalším přílivem mlhy."),
+    "projekt-2ep-t03": ("v1.0.0", "Urban Valley", "hra", "simulace", "🏙️",
+                        "Open-world hra ve městě: vydělávej na brigádách a minihrách, kupuj auta, bydlení "
+                        "a vzhled postavy, střídá se den a noc."),
+    "projekt-2ep-t04": ("v0.1.1", "Total Krieg", "hra", "strategie", "🪖",
+                        "Válčení, diplomacie a průmysl v polovině 20. století, inspirované Hearts of Iron."),
+    "projekt-2ep-t10": ("v1", "Hotel Lethe", "hra", "horor", "🏨",
+                        "Uteč ze strašidelného hotelu: plň úkoly, řeš hádanky a odhaluj příběh, "
+                        "který se skládá postupně."),
+    "projekt-2ep-t11": ("1.0", "Football Manager", "hra", "sportovní", "🏟️",
+                        "Fotbalová manažerská kariéra: vyber klub, řiď sestavu, přestupy a finance "
+                        "a doveď ho k úspěchu."),
+    "projekt-2ep-t13": ("v1.0.0", "EverHollow", "hra", "plošinovka", "🌲",
+                        "Plošinovka s pixel-artovou atmosférou: hledej klíče k dalším levelům, sbírej "
+                        "mince na vybavení a poraž bosse."),
+    "projekt-2ep-t14": ("Windows", "EduBoard", "aplikace", "vzdělávání", "🎓",
+                        "Desktopový školní informační systém: známky s váženým průměrem a rozvrh "
+                        "pro učitele i studenty, data na serveru."),
+}
+ZRCADLO_REPO = "senkyr/spsteam"
+PROJEKTY_ORG = "sps-trutnov-eps"
+AGENDA_2EP = ROOT.parents[3] / "Work" / "vyuka" / "predmety" / "vyvoj" / "projekty" / "trida-2ep"
 
 # Hry připíchnuté na začátek „Doporučujeme“ na titulní stránce, bez ohledu na hodnocení
 # (Jakub 15. 12. 2026: Simulátor čištění vzduchu tam zůstává).
@@ -160,6 +198,67 @@ def stahni_screenshot(kod, i, url):
     return f"img/{cil.name}"
 
 
+def featury(repo):
+    """Featury z pitche týmu (číslovaný seznam v sekci ## Featury)."""
+    md = (AGENDA_2EP / "zamer" / repo / f"{repo}.md").read_text(encoding="utf-8")
+    m = re.search(r"^## Featury\s*\n(.*?)(?=^## )", md, re.S | re.M)
+    return [re.sub(r"\s*—\s*\*\*problém:.*$", "", x).strip() for x in
+            re.findall(r"^\d+\.\s+(.+)$", m.group(1) if m else "", re.M)]
+
+
+def poznamky_privatniho(telo):
+    """Poznámky releasu z privátního repa bez odkazů do něj (návštěvník je neotevře)."""
+    telo = re.sub(r"<img[^>]*>", "", telo or "").replace("\r\n", "\n").lstrip("﻿")
+    radky = [r for r in telo.split("\n")
+             if not re.search(r"Full Changelog|github\.com/" + PROJEKTY_ORG + "/", r)]
+    return "\n".join(radky).strip()
+
+
+def pololetni(tymy):
+    """Pololetní projekty dvojic: data z agendy a privátních releasů, soubory ze zrcadla."""
+    cfg = json.loads((AGENDA_2EP / "_rezie" / "config.json").read_text(encoding="utf-8"))
+    studenti = cfg["studenti"]
+    tym_repa = {t["repo"]: t for t in cfg["tymy"].values()}
+    hry = []
+    for repo, (tag, nazev, druh, zanr, ikona, popis) in POLOLETI.items():
+        print(f"pololetí {repo} {tag}", file=sys.stderr)
+        loginy = tym_repa[repo]["clenove"]
+        skupiny = {studenti[x]["skupina"] for x in loginy}
+        if len(skupiny) != 1:
+            raise SystemExit(f"{repo}: členové jsou v různých skupinách {skupiny}")
+        cislo_sk = int(skupiny.pop()[-1])
+        clenove = [studenti[x]["prijmeni"] for x in loginy]
+        # Dvojice, která už na webu je z experimentu, zůstává týž tým.
+        tym_id = next((t["id"] for t in tymy.values()
+                       if t["skupina"] == cislo_sk and sorted(t["clenove"]) == sorted(clenove)), None)
+        if not tym_id:
+            nazev_tymu = " + ".join(clenove)
+            tym_id = slug(nazev_tymu)
+            tymy[tym_id] = {"id": tym_id, "nazev": nazev_tymu, "clenove": clenove, "skupina": cislo_sk}
+        zdroj = gh(f"repos/{PROJEKTY_ORG}/{repo}/releases/tags/{tag}")
+        zrcadlo = gh(f"repos/{ZRCADLO_REPO}/releases/tags/{repo}-{tag}")
+        if not zdroj or not zrcadlo or not zrcadlo["assets"]:
+            raise SystemExit(f"{repo}: chybí release {tag} nebo jeho zrcadlo {ZRCADLO_REPO}@{repo}-{tag}")
+        soubory = [{"jmeno": a["name"], "velikost": a["size"], "url": a["browser_download_url"],
+                    "platforma": platforma(a["name"]), "stazeni": a.get("download_count", 0)}
+                   for a in zrcadlo["assets"] if not NENABIZET.search(a["name"])]
+        release = {"tag": zdroj["tag_name"], "jmeno": zdroj.get("name") or zdroj["tag_name"],
+                   "datum": zdroj.get("published_at"), "url": None,
+                   "poznamky": poznamky_privatniho(zdroj.get("body")), "soubory": soubory}
+        info = gh(f"repos/{PROJEKTY_ORG}/{repo}") or {}
+        hry.append({
+            "id": slug(nazev), "kod": repo, "typ": "projekt", "skupina": cislo_sk, "nazev": nazev,
+            "zadani": "", "druh": druh, "zanr": zanr, "ikona": ikona,
+            "tym": tym_id, "namet": None, "namet_text": "", "featury": featury(repo),
+            "tech": info.get("language") or "", "repo": None, "popis": popis,
+            "release": release, "releasy": [release],
+            "platformy": sorted({s["platforma"] for s in soubory if s["platforma"]}),
+            "stazeni": sum(s["stazeni"] for s in soubory),
+            "recenze": [], "hodnoceni": None, "pocet_hodnoceni": 0, "screenshoty": [],
+        })
+    return hry
+
+
 def main():
     hry, tymy = [], {}
     for sk in SKUPINY:
@@ -197,7 +296,7 @@ def main():
             hv = [r["hvezdy"] for r in rv if r["hvezdy"] is not None]
             nazev = NAZVY[kod]
             hry.append({
-                "id": slug(nazev), "kod": kod, "skupina": cislo_sk, "nazev": nazev,
+                "id": slug(nazev), "kod": kod, "typ": "experiment", "skupina": cislo_sk, "nazev": nazev,
                 "zadani": zadani[:1].upper() + zadani[1:], "druh": druh, "zanr": zanr, "ikona": ikona,
                 "tym": slug(tym), "namet": namet, "namet_text": texty.get(kod, ""),
                 "tech": tech, "repo": repo, "popis": info.get("description") or "",
@@ -209,6 +308,10 @@ def main():
                 "pocet_hodnoceni": len(hv),
                 "screenshoty": [stahni_screenshot(kod, i, u) for i, u in enumerate(SCREENSHOTY.get(kod, []))],
             })
+    hry += pololetni(tymy)
+    duplicity = {h["id"] for h in hry if sum(x["id"] == h["id"] for x in hry) > 1}
+    if duplicity:
+        raise SystemExit(f"stejné id u více projektů: {duplicity}")
     podle_kodu = {h["kod"]: h["id"] for h in hry}
     data = {"vygenerovano": datetime.now(timezone.utc).isoformat(timespec="seconds"),
             "doporucene": [podle_kodu[k] for k in DOPORUCENE],
@@ -216,7 +319,7 @@ def main():
     PUBLIC.mkdir(exist_ok=True)
     (PUBLIC / "data.js").write_text("window.SPSTEAM = " + json.dumps(data, ensure_ascii=False, indent=1) + ";\n",
                                     encoding="utf-8", newline="\n")
-    print(f"{len(hry)} her, {len(tymy)} týmů, {sum(len(h['recenze']) for h in hry)} recenzí -> public/data.js",
+    print(f"{len(hry)} her ({sum(h['typ'] == 'projekt' for h in hry)} pololetních), {len(tymy)} týmů, {sum(len(h['recenze']) for h in hry)} recenzí -> public/data.js",
           file=sys.stderr)
 
 

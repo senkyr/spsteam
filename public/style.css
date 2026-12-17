@@ -136,6 +136,7 @@ main { flex: 1; width: 100%; max-width: 1180px; margin: 0 auto; padding: 1.4rem 
 .sekce { margin-bottom: 2.2rem; }
 .sekce-hlavicka { display: flex; justify-content: space-between; align-items: baseline; gap: 1rem; }
 .sekce-hlavicka a { font-size: .85rem; }
+.sekce-popis { margin: -.3rem 0 .6rem; font-size: .88rem; color: var(--text-slaby); }
 .rada { display: grid; grid-auto-flow: column; grid-auto-columns: minmax(230px, 1fr); gap: .9rem; overflow-x: auto; padding-bottom: .5rem; scroll-snap-type: x mandatory; scrollbar-width: thin; }
 .rada > * { scroll-snap-align: start; }
 .mrizka { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: .9rem; }
@@ -152,6 +153,7 @@ main { flex: 1; width: 100%; max-width: 1180px; margin: 0 auto; padding: 1.4rem 
 a.stitek:hover { background: var(--akcent); color: var(--akcent-text); text-decoration: none; }
 .stitek.druh-hra { background: color-mix(in srgb, var(--cervena) 22%, var(--panel2)); }
 .stitek.druh-aplikace { background: color-mix(in srgb, var(--zelena) 22%, var(--panel2)); }
+.stitek.typ-projekt { background: color-mix(in srgb, var(--zlata) 24%, var(--panel2)); }
 
 .cena { display: inline-flex; align-items: stretch; font-size: .8rem; border-radius: 3px; overflow: hidden; white-space: nowrap; }
 .cena .sleva { background: var(--cena-bg); color: var(--cena-text); font-weight: 800; padding: .1rem .4rem; }
@@ -243,6 +245,9 @@ a.stitek:hover { background: var(--akcent); color: var(--akcent-text); text-deco
 .poznamky ul { padding-left: 1.2rem; margin: .3rem 0; }
 .poznamky p { margin: .3rem 0; }
 .namet-text { white-space: pre-line; font-size: .92rem; border-left: 3px solid var(--zlata); padding: .2rem 0 .2rem .8rem; margin: 0; color: var(--text); }
+.featury-nadpis { font-size: .95rem; margin: .4rem 0 .3rem; color: var(--text-silny); }
+.featury { margin: 0; padding-left: 1.2rem; font-size: .9rem; }
+.featury li { margin: .25rem 0; }
 details.verze-starsi { border-top: 1px solid var(--okraj); padding: .5rem 0; }
 details.verze-starsi summary { cursor: pointer; color: var(--text-silny); }
 

@@ -1,5 +1,5 @@
 window.SPSTEAM = {
- "vygenerovano": "2026-12-15T10:52:13+00:00",
+ "vygenerovano": "2026-12-17T08:39:56+00:00",
  "doporucene": [
   "simulator-cisteni-vzduchu"
  ],
@@ -7,6 +7,7 @@ window.SPSTEAM = {
   {
    "id": "conwayova-hra-zivota",
    "kod": "Z28",
+   "typ": "experiment",
    "skupina": 1,
    "nazev": "Conwayova hra života",
    "zadani": "Conwayova hra života",
@@ -31,7 +32,7 @@ window.SPSTEAM = {
       "velikost": 14260485,
       "url": "https://github.com/KrocilV25/Z28-Conwayova-hra-ivota/releases/download/simulator/ConwayGameOfLife.exe",
       "platforma": "Windows",
-      "stazeni": 15
+      "stazeni": 20
      }
     ]
    },
@@ -48,7 +49,7 @@ window.SPSTEAM = {
        "velikost": 14260485,
        "url": "https://github.com/KrocilV25/Z28-Conwayova-hra-ivota/releases/download/simulator/ConwayGameOfLife.exe",
        "platforma": "Windows",
-       "stazeni": 15
+       "stazeni": 20
       }
      ]
     },
@@ -72,7 +73,7 @@ window.SPSTEAM = {
    "platformy": [
     "Windows"
    ],
-   "stazeni": 126,
+   "stazeni": 131,
    "recenze": [
     {
      "role": "hrac",
@@ -346,6 +347,7 @@ window.SPSTEAM = {
   {
    "id": "zombie-survival",
    "kod": "Z29",
+   "typ": "experiment",
    "skupina": 1,
    "nazev": "Zombie Survival",
    "zadani": "Zombie Survival",
@@ -370,7 +372,7 @@ window.SPSTEAM = {
       "velikost": 16012905,
       "url": "https://github.com/konecnym25/Zombie-Survival/releases/download/Survival/ZombieSurvival.exe",
       "platforma": "Windows",
-      "stazeni": 105
+      "stazeni": 111
      }
     ]
    },
@@ -395,7 +397,7 @@ window.SPSTEAM = {
        "velikost": 16012905,
        "url": "https://github.com/konecnym25/Zombie-Survival/releases/download/Survival/ZombieSurvival.exe",
        "platforma": "Windows",
-       "stazeni": 105
+       "stazeni": 111
       }
      ]
     }
@@ -403,7 +405,7 @@ window.SPSTEAM = {
    "platformy": [
     "Windows"
    ],
-   "stazeni": 105,
+   "stazeni": 111,
    "recenze": [
     {
      "role": "autor",
@@ -670,6 +672,7 @@ window.SPSTEAM = {
   {
    "id": "schranka-v-ram",
    "kod": "Z20",
+   "typ": "experiment",
    "skupina": 1,
    "nazev": "Schránka v RAM",
    "zadani": "Schránka v RAM",
@@ -694,7 +697,7 @@ window.SPSTEAM = {
       "velikost": 11347142,
       "url": "https://github.com/kasmanf25/Schranka_Ram/releases/download/latest/SchrankaRam.exe",
       "platforma": "Windows",
-      "stazeni": 99
+      "stazeni": 100
      }
     ]
    },
@@ -711,7 +714,7 @@ window.SPSTEAM = {
        "velikost": 11347142,
        "url": "https://github.com/kasmanf25/Schranka_Ram/releases/download/latest/SchrankaRam.exe",
        "platforma": "Windows",
-       "stazeni": 99
+       "stazeni": 100
       }
      ]
     }
@@ -719,7 +722,7 @@ window.SPSTEAM = {
    "platformy": [
     "Windows"
    ],
-   "stazeni": 99,
+   "stazeni": 100,
    "recenze": [
     {
      "role": "hrac",
@@ -943,6 +946,7 @@ window.SPSTEAM = {
   {
    "id": "rubik-s-cube-solver",
    "kod": "Z22",
+   "typ": "experiment",
    "skupina": 1,
    "nazev": "Rubik's Cube Solver",
    "zadani": "Rubikova kostka a timer",
@@ -967,7 +971,7 @@ window.SPSTEAM = {
       "velikost": 49002269,
       "url": "https://github.com/kasmanf25/Rubiks-cube-solver/releases/download/v2.0.0/RubiksCubeSolver.exe",
       "platforma": "Windows",
-      "stazeni": 40
+      "stazeni": 42
      }
     ]
    },
@@ -984,7 +988,7 @@ window.SPSTEAM = {
        "velikost": 49002269,
        "url": "https://github.com/kasmanf25/Rubiks-cube-solver/releases/download/v2.0.0/RubiksCubeSolver.exe",
        "platforma": "Windows",
-       "stazeni": 40
+       "stazeni": 42
       }
      ]
     },
@@ -1008,7 +1012,7 @@ window.SPSTEAM = {
    "platformy": [
     "Windows"
    ],
-   "stazeni": 139,
+   "stazeni": 141,
    "recenze": [
     {
      "role": "autor",
@@ -1289,6 +1293,7 @@ window.SPSTEAM = {
   {
    "id": "alchymistova-dilna",
    "kod": "Z19",
+   "typ": "experiment",
    "skupina": 1,
    "nazev": "Alchymistova dílna",
    "zadani": "Alchymistova dílna",
@@ -1313,14 +1318,14 @@ window.SPSTEAM = {
       "velikost": 15794626,
       "url": "https://github.com/lubinao25/AlchymistovaDilna/releases/download/V1.0.1/AlchymistovaDilna-windows.zip",
       "platforma": "Windows",
-      "stazeni": 10
+      "stazeni": 11
      },
      {
       "jmeno": "AlchymistovaDilna.exe",
       "velikost": 15996188,
       "url": "https://github.com/lubinao25/AlchymistovaDilna/releases/download/V1.0.1/AlchymistovaDilna.exe",
       "platforma": "Windows",
-      "stazeni": 3
+      "stazeni": 6
      }
     ]
    },
@@ -1337,14 +1342,14 @@ window.SPSTEAM = {
        "velikost": 15794626,
        "url": "https://github.com/lubinao25/AlchymistovaDilna/releases/download/V1.0.1/AlchymistovaDilna-windows.zip",
        "platforma": "Windows",
-       "stazeni": 10
+       "stazeni": 11
       },
       {
        "jmeno": "AlchymistovaDilna.exe",
        "velikost": 15996188,
        "url": "https://github.com/lubinao25/AlchymistovaDilna/releases/download/V1.0.1/AlchymistovaDilna.exe",
        "platforma": "Windows",
-       "stazeni": 3
+       "stazeni": 6
       }
      ]
     },
@@ -1368,7 +1373,7 @@ window.SPSTEAM = {
    "platformy": [
     "Windows"
    ],
-   "stazeni": 113,
+   "stazeni": 117,
    "recenze": [
     {
      "role": "hrac",
@@ -1639,6 +1644,7 @@ window.SPSTEAM = {
   {
    "id": "voxelchess-3d",
    "kod": "Z26",
+   "typ": "experiment",
    "skupina": 1,
    "nazev": "VoxelChess 3D",
    "zadani": "3D voxelové šachy",
@@ -1663,7 +1669,7 @@ window.SPSTEAM = {
       "velikost": 78383581,
       "url": "https://github.com/lubinao25/3DVoxelchess/releases/download/V1.0.1/VoxelChess.Game.exe",
       "platforma": "Windows",
-      "stazeni": 44
+      "stazeni": 46
      }
     ]
    },
@@ -1680,7 +1686,7 @@ window.SPSTEAM = {
        "velikost": 78383581,
        "url": "https://github.com/lubinao25/3DVoxelchess/releases/download/V1.0.1/VoxelChess.Game.exe",
        "platforma": "Windows",
-       "stazeni": 44
+       "stazeni": 46
       }
      ]
     },
@@ -1704,7 +1710,7 @@ window.SPSTEAM = {
    "platformy": [
     "Windows"
    ],
-   "stazeni": 139,
+   "stazeni": 141,
    "recenze": [
     {
      "role": "hrac",
@@ -1928,6 +1934,7 @@ window.SPSTEAM = {
   {
    "id": "zvukove-studio",
    "kod": "Z18",
+   "typ": "experiment",
    "skupina": 1,
    "nazev": "Zvukové studio",
    "zadani": "Zvukový editor a DJ stůl",
@@ -1952,14 +1959,14 @@ window.SPSTEAM = {
       "velikost": 286773291,
       "url": "https://github.com/kupecj25/Zvukov-editor/releases/download/v0.3.0/Z18-Studio-win-arm64.exe",
       "platforma": "Windows",
-      "stazeni": 13
+      "stazeni": 14
      },
      {
       "jmeno": "Z18-Studio-win-x64.exe",
       "velikost": 290619972,
       "url": "https://github.com/kupecj25/Zvukov-editor/releases/download/v0.3.0/Z18-Studio-win-x64.exe",
       "platforma": "Windows",
-      "stazeni": 5
+      "stazeni": 7
      }
     ]
    },
@@ -1976,14 +1983,14 @@ window.SPSTEAM = {
        "velikost": 286773291,
        "url": "https://github.com/kupecj25/Zvukov-editor/releases/download/v0.3.0/Z18-Studio-win-arm64.exe",
        "platforma": "Windows",
-       "stazeni": 13
+       "stazeni": 14
       },
       {
        "jmeno": "Z18-Studio-win-x64.exe",
        "velikost": 290619972,
        "url": "https://github.com/kupecj25/Zvukov-editor/releases/download/v0.3.0/Z18-Studio-win-x64.exe",
        "platforma": "Windows",
-       "stazeni": 5
+       "stazeni": 7
       }
      ]
     },
@@ -2021,7 +2028,7 @@ window.SPSTEAM = {
    "platformy": [
     "Windows"
    ],
-   "stazeni": 125,
+   "stazeni": 128,
    "recenze": [
     {
      "role": "hrac",
@@ -2229,6 +2236,7 @@ window.SPSTEAM = {
   {
    "id": "chcete-byt-milionarem",
    "kod": "Z27",
+   "typ": "experiment",
    "skupina": 1,
    "nazev": "Chcete být milionářem?",
    "zadani": "Chcete být milionářem",
@@ -2253,14 +2261,14 @@ window.SPSTEAM = {
       "velikost": 42379418,
       "url": "https://github.com/kupecj25/Chcete-byt-milion-em/releases/download/v1/Milionar-1.0.0-Windows-x64.zip",
       "platforma": "Windows",
-      "stazeni": 99
+      "stazeni": 101
      },
      {
       "jmeno": "Milionar-1.0.0.zip",
       "velikost": 124079111,
       "url": "https://github.com/kupecj25/Chcete-byt-milion-em/releases/download/v1/Milionar-1.0.0.zip",
       "platforma": "Windows",
-      "stazeni": 2
+      "stazeni": 4
      }
     ]
    },
@@ -2277,14 +2285,14 @@ window.SPSTEAM = {
        "velikost": 42379418,
        "url": "https://github.com/kupecj25/Chcete-byt-milion-em/releases/download/v1/Milionar-1.0.0-Windows-x64.zip",
        "platforma": "Windows",
-       "stazeni": 99
+       "stazeni": 101
       },
       {
        "jmeno": "Milionar-1.0.0.zip",
        "velikost": 124079111,
        "url": "https://github.com/kupecj25/Chcete-byt-milion-em/releases/download/v1/Milionar-1.0.0.zip",
        "platforma": "Windows",
-       "stazeni": 2
+       "stazeni": 4
       }
      ]
     }
@@ -2292,7 +2300,7 @@ window.SPSTEAM = {
    "platformy": [
     "Windows"
    ],
-   "stazeni": 101,
+   "stazeni": 105,
    "recenze": [
     {
      "role": "hrac",
@@ -2516,6 +2524,7 @@ window.SPSTEAM = {
   {
    "id": "music-player",
    "kod": "Z16",
+   "typ": "experiment",
    "skupina": 1,
    "nazev": "Music Player",
    "zadani": "Hudební přehrávač",
@@ -2540,7 +2549,7 @@ window.SPSTEAM = {
       "velikost": 16270026,
       "url": "https://github.com/jarkovskym25/Z-16_Music_player/releases/download/v1.1.0/main.exe",
       "platforma": "Windows",
-      "stazeni": 12
+      "stazeni": 14
      }
     ]
    },
@@ -2557,7 +2566,7 @@ window.SPSTEAM = {
        "velikost": 16270026,
        "url": "https://github.com/jarkovskym25/Z-16_Music_player/releases/download/v1.1.0/main.exe",
        "platforma": "Windows",
-       "stazeni": 12
+       "stazeni": 14
       }
      ]
     },
@@ -2581,7 +2590,7 @@ window.SPSTEAM = {
    "platformy": [
     "Windows"
    ],
-   "stazeni": 97,
+   "stazeni": 99,
    "recenze": [
     {
      "role": "hrac",
@@ -2745,6 +2754,7 @@ window.SPSTEAM = {
   {
    "id": "hadani-kodu",
    "kod": "Z17",
+   "typ": "experiment",
    "skupina": 1,
    "nazev": "Hádání kódu",
    "zadani": "Hádání kódu",
@@ -2769,7 +2779,7 @@ window.SPSTEAM = {
       "velikost": 5542652,
       "url": "https://github.com/duchatschm25/Z17-h-d-n-k-du/releases/download/v1.1.0/hry.exe",
       "platforma": "Windows",
-      "stazeni": 25
+      "stazeni": 27
      }
     ]
    },
@@ -2786,7 +2796,7 @@ window.SPSTEAM = {
        "velikost": 5542652,
        "url": "https://github.com/duchatschm25/Z17-h-d-n-k-du/releases/download/v1.1.0/hry.exe",
        "platforma": "Windows",
-       "stazeni": 25
+       "stazeni": 27
       }
      ]
     },
@@ -2817,7 +2827,7 @@ window.SPSTEAM = {
    "platformy": [
     "Windows"
    ],
-   "stazeni": 111,
+   "stazeni": 113,
    "recenze": [
     {
      "role": "hrac",
@@ -3084,6 +3094,7 @@ window.SPSTEAM = {
   {
    "id": "josefuv-obchod",
    "kod": "Z23",
+   "typ": "experiment",
    "skupina": 1,
    "nazev": "Josefův obchod",
    "zadani": "Josefův obchod (pájení)",
@@ -3108,7 +3119,7 @@ window.SPSTEAM = {
       "velikost": 23824637,
       "url": "https://github.com/maissnerl25/2.EP-sk1-23-pepuv-obchod/releases/download/v1.0.0/JosefuvObchod.exe",
       "platforma": "Windows",
-      "stazeni": 81
+      "stazeni": 82
      }
     ]
    },
@@ -3125,7 +3136,7 @@ window.SPSTEAM = {
        "velikost": 23824637,
        "url": "https://github.com/maissnerl25/2.EP-sk1-23-pepuv-obchod/releases/download/v1.0.0/JosefuvObchod.exe",
        "platforma": "Windows",
-       "stazeni": 81
+       "stazeni": 82
       }
      ]
     }
@@ -3133,7 +3144,7 @@ window.SPSTEAM = {
    "platformy": [
     "Windows"
    ],
-   "stazeni": 81,
+   "stazeni": 82,
    "recenze": [
     {
      "role": "hrac",
@@ -3357,6 +3368,7 @@ window.SPSTEAM = {
   {
    "id": "monitor-aktivity",
    "kod": "Z25",
+   "typ": "experiment",
    "skupina": 1,
    "nazev": "Monitor aktivity",
    "zadani": "Monitor výkonu PC",
@@ -3381,21 +3393,21 @@ window.SPSTEAM = {
       "velikost": 47297641,
       "url": "https://github.com/Dostalj25/2.ep-sk1-25-monitor-aktivity/releases/download/app/MonitorAktivity.exe",
       "platforma": "Windows",
-      "stazeni": 75
+      "stazeni": 76
      },
      {
       "jmeno": "Monitor.aktivity.Apple.Silicon.app.zip",
       "velikost": 45409258,
       "url": "https://github.com/Dostalj25/2.ep-sk1-25-monitor-aktivity/releases/download/app/Monitor.aktivity.Apple.Silicon.app.zip",
       "platforma": "macOS",
-      "stazeni": 1
+      "stazeni": 2
      },
      {
       "jmeno": "Monitor.aktivity.Intel.app.zip",
       "velikost": 47182488,
       "url": "https://github.com/Dostalj25/2.ep-sk1-25-monitor-aktivity/releases/download/app/Monitor.aktivity.Intel.app.zip",
       "platforma": "macOS",
-      "stazeni": 1
+      "stazeni": 2
      }
     ]
    },
@@ -3412,21 +3424,21 @@ window.SPSTEAM = {
        "velikost": 47297641,
        "url": "https://github.com/Dostalj25/2.ep-sk1-25-monitor-aktivity/releases/download/app/MonitorAktivity.exe",
        "platforma": "Windows",
-       "stazeni": 75
+       "stazeni": 76
       },
       {
        "jmeno": "Monitor.aktivity.Apple.Silicon.app.zip",
        "velikost": 45409258,
        "url": "https://github.com/Dostalj25/2.ep-sk1-25-monitor-aktivity/releases/download/app/Monitor.aktivity.Apple.Silicon.app.zip",
        "platforma": "macOS",
-       "stazeni": 1
+       "stazeni": 2
       },
       {
        "jmeno": "Monitor.aktivity.Intel.app.zip",
        "velikost": 47182488,
        "url": "https://github.com/Dostalj25/2.ep-sk1-25-monitor-aktivity/releases/download/app/Monitor.aktivity.Intel.app.zip",
        "platforma": "macOS",
-       "stazeni": 1
+       "stazeni": 2
       }
      ]
     }
@@ -3435,7 +3447,7 @@ window.SPSTEAM = {
     "Windows",
     "macOS"
    ],
-   "stazeni": 77,
+   "stazeni": 80,
    "recenze": [
     {
      "role": "hrac",
@@ -3659,6 +3671,7 @@ window.SPSTEAM = {
   {
    "id": "deskbuddy",
    "kod": "Z21",
+   "typ": "experiment",
    "skupina": 1,
    "nazev": "DeskBuddy",
    "zadani": "DeskBuddy",
@@ -3683,7 +3696,7 @@ window.SPSTEAM = {
       "velikost": 12517630,
       "url": "https://github.com/kabrtj25/deskBuddy/releases/download/v1.0.0/deskBuddy.exe",
       "platforma": "Windows",
-      "stazeni": 103
+      "stazeni": 104
      }
     ]
    },
@@ -3700,7 +3713,7 @@ window.SPSTEAM = {
        "velikost": 12517630,
        "url": "https://github.com/kabrtj25/deskBuddy/releases/download/v1.0.0/deskBuddy.exe",
        "platforma": "Windows",
-       "stazeni": 103
+       "stazeni": 104
       }
      ]
     }
@@ -3708,7 +3721,7 @@ window.SPSTEAM = {
    "platformy": [
     "Windows"
    ],
-   "stazeni": 103,
+   "stazeni": 104,
    "recenze": [
     {
      "role": "hrac",
@@ -3924,6 +3937,7 @@ window.SPSTEAM = {
   {
    "id": "logaritmy",
    "kod": "Z24",
+   "typ": "experiment",
    "skupina": 1,
    "nazev": "Logaritmy",
    "zadani": "Logaritmy",
@@ -3937,35 +3951,35 @@ window.SPSTEAM = {
    "repo": "lorencm25/logaritmy",
    "popis": "",
    "release": {
-    "tag": "2.0.0",
+    "tag": "2.0.1",
     "jmeno": "Logaritmy",
     "datum": "2026-12-01T09:57:37Z",
-    "url": "https://github.com/lorencm25/logaritmy/releases/tag/2.0.0",
+    "url": "https://github.com/lorencm25/logaritmy/releases/tag/2.0.1",
     "poznamky": "Program co dokáže vypočítat  jednoduché logaritmy",
     "soubory": [
      {
-      "jmeno": "Logaritmy.exe",
-      "velikost": 10144097,
-      "url": "https://github.com/lorencm25/logaritmy/releases/download/2.0.0/Logaritmy.exe",
+      "jmeno": "Logaritmy.zip",
+      "velikost": 9901060,
+      "url": "https://github.com/lorencm25/logaritmy/releases/download/2.0.1/Logaritmy.zip",
       "platforma": "Windows",
-      "stazeni": 53
+      "stazeni": 0
      }
     ]
    },
    "releasy": [
     {
-     "tag": "2.0.0",
+     "tag": "2.0.1",
      "jmeno": "Logaritmy",
      "datum": "2026-12-01T09:57:37Z",
-     "url": "https://github.com/lorencm25/logaritmy/releases/tag/2.0.0",
+     "url": "https://github.com/lorencm25/logaritmy/releases/tag/2.0.1",
      "poznamky": "Program co dokáže vypočítat  jednoduché logaritmy",
      "soubory": [
       {
-       "jmeno": "Logaritmy.exe",
-       "velikost": 10144097,
-       "url": "https://github.com/lorencm25/logaritmy/releases/download/2.0.0/Logaritmy.exe",
+       "jmeno": "Logaritmy.zip",
+       "velikost": 9901060,
+       "url": "https://github.com/lorencm25/logaritmy/releases/download/2.0.1/Logaritmy.zip",
        "platforma": "Windows",
-       "stazeni": 53
+       "stazeni": 0
       }
      ]
     }
@@ -3973,7 +3987,7 @@ window.SPSTEAM = {
    "platformy": [
     "Windows"
    ],
-   "stazeni": 53,
+   "stazeni": 0,
    "recenze": [
     {
      "role": "autor",
@@ -4185,6 +4199,7 @@ window.SPSTEAM = {
   {
    "id": "meme-tycoon",
    "kod": "Z01",
+   "typ": "experiment",
    "skupina": 2,
    "nazev": "Meme Tycoon",
    "zadani": "Brainrot tycoon",
@@ -4209,14 +4224,14 @@ window.SPSTEAM = {
       "velikost": 13182428,
       "url": "https://github.com/svobodam25/meme_tycoon/releases/download/1.1.0/MemeTycoon-windows-x64.zip",
       "platforma": "Windows",
-      "stazeni": 28
+      "stazeni": 29
      },
      {
       "jmeno": "MemeTycoon.exe",
       "velikost": 13384341,
       "url": "https://github.com/svobodam25/meme_tycoon/releases/download/1.1.0/MemeTycoon.exe",
       "platforma": "Windows",
-      "stazeni": 3
+      "stazeni": 4
      }
     ]
    },
@@ -4233,14 +4248,14 @@ window.SPSTEAM = {
        "velikost": 13182428,
        "url": "https://github.com/svobodam25/meme_tycoon/releases/download/1.1.0/MemeTycoon-windows-x64.zip",
        "platforma": "Windows",
-       "stazeni": 28
+       "stazeni": 29
       },
       {
        "jmeno": "MemeTycoon.exe",
        "velikost": 13384341,
        "url": "https://github.com/svobodam25/meme_tycoon/releases/download/1.1.0/MemeTycoon.exe",
        "platforma": "Windows",
-       "stazeni": 3
+       "stazeni": 4
       }
      ]
     },
@@ -4271,7 +4286,7 @@ window.SPSTEAM = {
    "platformy": [
     "Windows"
    ],
-   "stazeni": 140,
+   "stazeni": 142,
    "recenze": [
     {
      "role": "hrac",
@@ -4537,6 +4552,7 @@ window.SPSTEAM = {
   {
    "id": "fuel-radar",
    "kod": "Z06",
+   "typ": "experiment",
    "skupina": 2,
    "nazev": "Fuel Radar",
    "zadani": "Nejlevnější palivo",
@@ -4561,14 +4577,14 @@ window.SPSTEAM = {
       "velikost": 9475903,
       "url": "https://github.com/svobodam25/fuelradar/releases/download/1.1.0/FuelRadar-1.1.0-windows-x64.zip",
       "platforma": "Windows",
-      "stazeni": 98
+      "stazeni": 99
      },
      {
       "jmeno": "FuelRadar.exe",
       "velikost": 9738569,
       "url": "https://github.com/svobodam25/fuelradar/releases/download/1.1.0/FuelRadar.exe",
       "platforma": "Windows",
-      "stazeni": 10
+      "stazeni": 11
      }
     ]
    },
@@ -4585,14 +4601,14 @@ window.SPSTEAM = {
        "velikost": 9475903,
        "url": "https://github.com/svobodam25/fuelradar/releases/download/1.1.0/FuelRadar-1.1.0-windows-x64.zip",
        "platforma": "Windows",
-       "stazeni": 98
+       "stazeni": 99
       },
       {
        "jmeno": "FuelRadar.exe",
        "velikost": 9738569,
        "url": "https://github.com/svobodam25/fuelradar/releases/download/1.1.0/FuelRadar.exe",
        "platforma": "Windows",
-       "stazeni": 10
+       "stazeni": 11
       }
      ]
     },
@@ -4616,7 +4632,7 @@ window.SPSTEAM = {
    "platformy": [
     "Windows"
    ],
-   "stazeni": 191,
+   "stazeni": 193,
    "recenze": [
     {
      "role": "hrac",
@@ -4799,6 +4815,7 @@ window.SPSTEAM = {
   {
    "id": "piskvorky",
    "kod": "Z02",
+   "typ": "experiment",
    "skupina": 2,
    "nazev": "Piškvorky",
    "zadani": "Piškvorky",
@@ -4823,7 +4840,7 @@ window.SPSTEAM = {
       "velikost": 14699758,
       "url": "https://github.com/pavliqqqqqq/Piskvarky/releases/download/z%C3%A1%C5%99ivky/net8.0.zip",
       "platforma": "Windows",
-      "stazeni": 21
+      "stazeni": 22
      }
     ]
    },
@@ -4840,7 +4857,7 @@ window.SPSTEAM = {
        "velikost": 14699758,
        "url": "https://github.com/pavliqqqqqq/Piskvarky/releases/download/z%C3%A1%C5%99ivky/net8.0.zip",
        "platforma": "Windows",
-       "stazeni": 21
+       "stazeni": 22
       }
      ]
     },
@@ -4880,7 +4897,7 @@ window.SPSTEAM = {
    "platformy": [
     "Windows"
    ],
-   "stazeni": 215,
+   "stazeni": 216,
    "recenze": [
     {
      "role": "hrac",
@@ -5065,6 +5082,7 @@ window.SPSTEAM = {
   {
    "id": "vratny-a-doklady",
    "kod": "Z03",
+   "typ": "experiment",
    "skupina": 2,
    "nazev": "Vrátný a doklady",
    "zadani": "Vrátný a doklady",
@@ -5089,7 +5107,7 @@ window.SPSTEAM = {
       "velikost": 47430026,
       "url": "https://github.com/mprusek25/documents-please/releases/download/win/document-please-windows.zip",
       "platforma": "Windows",
-      "stazeni": 107
+      "stazeni": 109
      }
     ]
    },
@@ -5106,7 +5124,7 @@ window.SPSTEAM = {
        "velikost": 47430026,
        "url": "https://github.com/mprusek25/documents-please/releases/download/win/document-please-windows.zip",
        "platforma": "Windows",
-       "stazeni": 107
+       "stazeni": 109
       }
      ]
     }
@@ -5114,7 +5132,7 @@ window.SPSTEAM = {
    "platformy": [
     "Windows"
    ],
-   "stazeni": 107,
+   "stazeni": 109,
    "recenze": [
     {
      "role": "hrac",
@@ -5313,6 +5331,7 @@ window.SPSTEAM = {
   {
    "id": "chaos-city",
    "kod": "Z04",
+   "typ": "experiment",
    "skupina": 2,
    "nazev": "Chaos City",
    "zadani": "GTA 1 shora",
@@ -5337,7 +5356,7 @@ window.SPSTEAM = {
       "velikost": 46586697,
       "url": "https://github.com/TBprokop25/Z04---GTA1/releases/download/v1.6/ChaosCity-win-x64.zip",
       "platforma": "Windows",
-      "stazeni": 45
+      "stazeni": 50
      }
     ]
    },
@@ -5354,7 +5373,7 @@ window.SPSTEAM = {
        "velikost": 46586697,
        "url": "https://github.com/TBprokop25/Z04---GTA1/releases/download/v1.6/ChaosCity-win-x64.zip",
        "platforma": "Windows",
-       "stazeni": 45
+       "stazeni": 50
       }
      ]
     },
@@ -5498,7 +5517,7 @@ window.SPSTEAM = {
    "platformy": [
     "Windows"
    ],
-   "stazeni": 366,
+   "stazeni": 371,
    "recenze": [
     {
      "role": "hrac",
@@ -5800,6 +5819,7 @@ window.SPSTEAM = {
   {
    "id": "waterflow",
    "kod": "Z07",
+   "typ": "experiment",
    "skupina": 2,
    "nazev": "Waterflow",
    "zadani": "Simulátor vody",
@@ -5824,7 +5844,7 @@ window.SPSTEAM = {
       "velikost": 26492744,
       "url": "https://github.com/Vanousek29/waterflow/releases/download/v.1.0.2/VodniHra.exe",
       "platforma": "Windows",
-      "stazeni": 72
+      "stazeni": 76
      }
     ]
    },
@@ -5841,7 +5861,7 @@ window.SPSTEAM = {
        "velikost": 26492744,
        "url": "https://github.com/Vanousek29/waterflow/releases/download/v.1.0.2/VodniHra.exe",
        "platforma": "Windows",
-       "stazeni": 72
+       "stazeni": 76
       }
      ]
     },
@@ -5873,7 +5893,7 @@ window.SPSTEAM = {
    "platformy": [
     "Windows"
    ],
-   "stazeni": 171,
+   "stazeni": 175,
    "recenze": [
     {
      "role": "hrac",
@@ -6114,6 +6134,7 @@ window.SPSTEAM = {
   {
    "id": "mechova-hra",
    "kod": "Z05",
+   "typ": "experiment",
    "skupina": 2,
    "nazev": "Mechová hra",
    "zadani": "Rogue hra v konzoli",
@@ -6138,7 +6159,7 @@ window.SPSTEAM = {
       "velikost": 8323270,
       "url": "https://github.com/FoxikCode/Hra-konzole/releases/download/hra2/MechovaHra.exe",
       "platforma": "Windows",
-      "stazeni": 48
+      "stazeni": 50
      }
     ]
    },
@@ -6155,7 +6176,7 @@ window.SPSTEAM = {
        "velikost": 8323270,
        "url": "https://github.com/FoxikCode/Hra-konzole/releases/download/hra2/MechovaHra.exe",
        "platforma": "Windows",
-       "stazeni": 48
+       "stazeni": 50
       }
      ]
     },
@@ -6195,7 +6216,7 @@ window.SPSTEAM = {
    "platformy": [
     "Windows"
    ],
-   "stazeni": 145,
+   "stazeni": 147,
    "recenze": [
     {
      "role": "hrac",
@@ -6418,6 +6439,7 @@ window.SPSTEAM = {
   {
    "id": "to-do-list",
    "kod": "Z12",
+   "typ": "experiment",
    "skupina": 2,
    "nazev": "To-do list",
    "zadani": "To-do list",
@@ -6442,7 +6464,7 @@ window.SPSTEAM = {
       "velikost": 11479126,
       "url": "https://github.com/StepanSitina/To-do-list/releases/download/V1.0.2/To-do.list.exe",
       "platforma": "Windows",
-      "stazeni": 21
+      "stazeni": 23
      }
     ]
    },
@@ -6459,7 +6481,7 @@ window.SPSTEAM = {
        "velikost": 11479126,
        "url": "https://github.com/StepanSitina/To-do-list/releases/download/V1.0.2/To-do.list.exe",
        "platforma": "Windows",
-       "stazeni": 21
+       "stazeni": 23
       }
      ]
     },
@@ -6491,7 +6513,7 @@ window.SPSTEAM = {
    "platformy": [
     "Windows"
    ],
-   "stazeni": 120,
+   "stazeni": 122,
    "recenze": [
     {
      "role": "hrac",
@@ -6693,6 +6715,7 @@ window.SPSTEAM = {
   {
    "id": "penaltovy-rozstrel-3d",
    "kod": "Z08",
+   "typ": "experiment",
    "skupina": 2,
    "nazev": "Penaltový rozstřel 3D",
    "zadani": "Penaltový rozstřel",
@@ -6717,21 +6740,21 @@ window.SPSTEAM = {
       "velikost": 35484176,
       "url": "https://github.com/pjentakf25/penalty-shootouts-/releases/download/v1.1.0/PenaltyShootout-mac-apple-silicon.zip",
       "platforma": "macOS",
-      "stazeni": 5
+      "stazeni": 6
      },
      {
       "jmeno": "PenaltyShootout-mac-intel.zip",
       "velikost": 37378437,
       "url": "https://github.com/pjentakf25/penalty-shootouts-/releases/download/v1.1.0/PenaltyShootout-mac-intel.zip",
       "platforma": "macOS",
-      "stazeni": 1
+      "stazeni": 2
      },
      {
       "jmeno": "PenaltyShootout-win-x64.zip",
       "velikost": 37134450,
       "url": "https://github.com/pjentakf25/penalty-shootouts-/releases/download/v1.1.0/PenaltyShootout-win-x64.zip",
       "platforma": "Windows",
-      "stazeni": 2
+      "stazeni": 3
      }
     ]
    },
@@ -6748,21 +6771,21 @@ window.SPSTEAM = {
        "velikost": 35484176,
        "url": "https://github.com/pjentakf25/penalty-shootouts-/releases/download/v1.1.0/PenaltyShootout-mac-apple-silicon.zip",
        "platforma": "macOS",
-       "stazeni": 5
+       "stazeni": 6
       },
       {
        "jmeno": "PenaltyShootout-mac-intel.zip",
        "velikost": 37378437,
        "url": "https://github.com/pjentakf25/penalty-shootouts-/releases/download/v1.1.0/PenaltyShootout-mac-intel.zip",
        "platforma": "macOS",
-       "stazeni": 1
+       "stazeni": 2
       },
       {
        "jmeno": "PenaltyShootout-win-x64.zip",
        "velikost": 37134450,
        "url": "https://github.com/pjentakf25/penalty-shootouts-/releases/download/v1.1.0/PenaltyShootout-win-x64.zip",
        "platforma": "Windows",
-       "stazeni": 2
+       "stazeni": 3
       }
      ]
     },
@@ -6787,7 +6810,7 @@ window.SPSTEAM = {
     "Windows",
     "macOS"
    ],
-   "stazeni": 112,
+   "stazeni": 115,
    "recenze": [
     {
      "role": "hrac",
@@ -6999,6 +7022,7 @@ window.SPSTEAM = {
   {
    "id": "daily-hry-tracker",
    "kod": "Z14",
+   "typ": "experiment",
    "skupina": 2,
    "nazev": "Daily Hry Tracker",
    "zadani": "Tracker denních her",
@@ -7023,28 +7047,28 @@ window.SPSTEAM = {
       "velikost": 37721467,
       "url": "https://github.com/pjentakf25/daily-hry-tracker-/releases/download/v1.1.0/DailyHryTracker-linux-x64.zip",
       "platforma": "Linux",
-      "stazeni": 94
+      "stazeni": 95
      },
      {
       "jmeno": "DailyHryTracker-osx-arm64.zip",
       "velikost": 35958936,
       "url": "https://github.com/pjentakf25/daily-hry-tracker-/releases/download/v1.1.0/DailyHryTracker-osx-arm64.zip",
       "platforma": "macOS",
-      "stazeni": 3
+      "stazeni": 4
      },
      {
       "jmeno": "DailyHryTracker-osx-x64.zip",
       "velikost": 37862947,
       "url": "https://github.com/pjentakf25/daily-hry-tracker-/releases/download/v1.1.0/DailyHryTracker-osx-x64.zip",
       "platforma": "macOS",
-      "stazeni": 2
+      "stazeni": 3
      },
      {
       "jmeno": "DailyHryTracker-win-x64.zip",
       "velikost": 37701918,
       "url": "https://github.com/pjentakf25/daily-hry-tracker-/releases/download/v1.1.0/DailyHryTracker-win-x64.zip",
       "platforma": "Windows",
-      "stazeni": 10
+      "stazeni": 14
      }
     ]
    },
@@ -7061,28 +7085,28 @@ window.SPSTEAM = {
        "velikost": 37721467,
        "url": "https://github.com/pjentakf25/daily-hry-tracker-/releases/download/v1.1.0/DailyHryTracker-linux-x64.zip",
        "platforma": "Linux",
-       "stazeni": 94
+       "stazeni": 95
       },
       {
        "jmeno": "DailyHryTracker-osx-arm64.zip",
        "velikost": 35958936,
        "url": "https://github.com/pjentakf25/daily-hry-tracker-/releases/download/v1.1.0/DailyHryTracker-osx-arm64.zip",
        "platforma": "macOS",
-       "stazeni": 3
+       "stazeni": 4
       },
       {
        "jmeno": "DailyHryTracker-osx-x64.zip",
        "velikost": 37862947,
        "url": "https://github.com/pjentakf25/daily-hry-tracker-/releases/download/v1.1.0/DailyHryTracker-osx-x64.zip",
        "platforma": "macOS",
-       "stazeni": 2
+       "stazeni": 3
       },
       {
        "jmeno": "DailyHryTracker-win-x64.zip",
        "velikost": 37701918,
        "url": "https://github.com/pjentakf25/daily-hry-tracker-/releases/download/v1.1.0/DailyHryTracker-win-x64.zip",
        "platforma": "Windows",
-       "stazeni": 10
+       "stazeni": 14
       }
      ]
     },
@@ -7129,7 +7153,7 @@ window.SPSTEAM = {
     "Windows",
     "macOS"
    ],
-   "stazeni": 202,
+   "stazeni": 209,
    "recenze": [
     {
      "role": "hrac",
@@ -7337,6 +7361,7 @@ window.SPSTEAM = {
   {
    "id": "mistotify",
    "kod": "Z09",
+   "typ": "experiment",
    "skupina": 2,
    "nazev": "Mistotify",
    "zadani": "Přehrávač hudby",
@@ -7361,7 +7386,7 @@ window.SPSTEAM = {
       "velikost": 124698503,
       "url": "https://github.com/svadlakr25/Mistotify/releases/download/1.0.0.1/mistofy.2.zip",
       "platforma": "Windows",
-      "stazeni": 50
+      "stazeni": 51
      }
     ]
    },
@@ -7378,7 +7403,7 @@ window.SPSTEAM = {
        "velikost": 124698503,
        "url": "https://github.com/svadlakr25/Mistotify/releases/download/1.0.0.1/mistofy.2.zip",
        "platforma": "Windows",
-       "stazeni": 50
+       "stazeni": 51
       }
      ]
     },
@@ -7402,7 +7427,7 @@ window.SPSTEAM = {
    "platformy": [
     "Windows"
    ],
-   "stazeni": 144,
+   "stazeni": 145,
    "recenze": [
     {
      "role": "hrac",
@@ -7669,6 +7694,7 @@ window.SPSTEAM = {
   {
    "id": "minecraft-2d",
    "kod": "Z10",
+   "typ": "experiment",
    "skupina": 2,
    "nazev": "Minecraft 2D",
    "zadani": "Minecraft 2D",
@@ -7693,7 +7719,7 @@ window.SPSTEAM = {
       "velikost": 46005828,
       "url": "https://github.com/stiburekf25/minecraft_2D_projekt/releases/download/v2/Minecraft_exe.zip",
       "platforma": "Windows",
-      "stazeni": 18
+      "stazeni": 19
      }
     ]
    },
@@ -7710,7 +7736,7 @@ window.SPSTEAM = {
        "velikost": 46005828,
        "url": "https://github.com/stiburekf25/minecraft_2D_projekt/releases/download/v2/Minecraft_exe.zip",
        "platforma": "Windows",
-       "stazeni": 18
+       "stazeni": 19
       }
      ]
     },
@@ -7734,7 +7760,7 @@ window.SPSTEAM = {
    "platformy": [
     "Windows"
    ],
-   "stazeni": 116,
+   "stazeni": 117,
    "recenze": [
     {
      "role": "hrac",
@@ -7951,6 +7977,7 @@ window.SPSTEAM = {
   {
    "id": "simulator-cisteni-vzduchu",
    "kod": "Z11",
+   "typ": "experiment",
    "skupina": 2,
    "nazev": "Simulátor čištění vzduchu",
    "zadani": "Čištění vzduchu",
@@ -7975,7 +8002,7 @@ window.SPSTEAM = {
       "velikost": 53436870,
       "url": "https://github.com/vitm25/Simulator-cisteni-vzduchu/releases/download/v1.1.0/SimulatorCisteniVzduchu.exe",
       "platforma": "Windows",
-      "stazeni": 31
+      "stazeni": 40
      }
     ]
    },
@@ -7992,7 +8019,7 @@ window.SPSTEAM = {
        "velikost": 53436870,
        "url": "https://github.com/vitm25/Simulator-cisteni-vzduchu/releases/download/v1.1.0/SimulatorCisteniVzduchu.exe",
        "platforma": "Windows",
-       "stazeni": 31
+       "stazeni": 40
       }
      ]
     },
@@ -8016,7 +8043,7 @@ window.SPSTEAM = {
    "platformy": [
     "Windows"
    ],
-   "stazeni": 135,
+   "stazeni": 144,
    "recenze": [
     {
      "role": "hrac",
@@ -8209,6 +8236,7 @@ window.SPSTEAM = {
   {
    "id": "drum-tycoon",
    "kod": "Z13",
+   "typ": "experiment",
    "skupina": 2,
    "nazev": "Drum Tycoon",
    "zadani": "Bicí s upgrady",
@@ -8233,7 +8261,7 @@ window.SPSTEAM = {
       "velikost": 13995366,
       "url": "https://github.com/Kykyn-coding/bici-upgrader/releases/download/v.1.0.1/DrumTycoon.exe",
       "platforma": "Windows",
-      "stazeni": 81
+      "stazeni": 83
      }
     ]
    },
@@ -8250,7 +8278,7 @@ window.SPSTEAM = {
        "velikost": 13995366,
        "url": "https://github.com/Kykyn-coding/bici-upgrader/releases/download/v.1.0.1/DrumTycoon.exe",
        "platforma": "Windows",
-       "stazeni": 81
+       "stazeni": 83
       }
      ]
     },
@@ -8266,7 +8294,7 @@ window.SPSTEAM = {
    "platformy": [
     "Windows"
    ],
-   "stazeni": 81,
+   "stazeni": 83,
    "recenze": [
     {
      "role": "hrac",
@@ -8456,6 +8484,454 @@ window.SPSTEAM = {
    "hodnoceni": 2.9,
    "pocet_hodnoceni": 10,
    "screenshoty": []
+  },
+  {
+   "id": "mistwatch",
+   "kod": "projekt-2ep-t01",
+   "typ": "projekt",
+   "skupina": 2,
+   "nazev": "Mistwatch",
+   "zadani": "",
+   "druh": "hra",
+   "zanr": "survival",
+   "ikona": "🗼",
+   "tym": "zhmuryk-svoboda",
+   "namet": null,
+   "namet_text": "",
+   "featury": [
+    "Volná stavba základny — rozmístění hradeb, věží a pastí podle vlastního plánu.",
+    "Výpravy s lucernou — omezené palivo nutí rozhodnout, kdy se vrátit.",
+    "Přílivy mlhy — pravidelné vlny nepřátel prověří přípravu obrany."
+   ],
+   "tech": "Python",
+   "repo": null,
+   "popis": "Survival v nekonečné mlze: vybuduj a braň základnu kolem majáku, s lucernou vyrážej pro suroviny a vrať se včas před dalším přílivem mlhy.",
+   "release": {
+    "tag": "1.0.0",
+    "jmeno": "1.0.0",
+    "datum": "2026-12-17T07:25:24Z",
+    "url": null,
+    "poznamky": "",
+    "soubory": [
+     {
+      "jmeno": "Mistwatch.exe",
+      "velikost": 65254366,
+      "url": "https://github.com/senkyr/spsteam/releases/download/projekt-2ep-t01-1.0.0/Mistwatch.exe",
+      "platforma": "Windows",
+      "stazeni": 0
+     }
+    ]
+   },
+   "releasy": [
+    {
+     "tag": "1.0.0",
+     "jmeno": "1.0.0",
+     "datum": "2026-12-17T07:25:24Z",
+     "url": null,
+     "poznamky": "",
+     "soubory": [
+      {
+       "jmeno": "Mistwatch.exe",
+       "velikost": 65254366,
+       "url": "https://github.com/senkyr/spsteam/releases/download/projekt-2ep-t01-1.0.0/Mistwatch.exe",
+       "platforma": "Windows",
+       "stazeni": 0
+      }
+     ]
+    }
+   ],
+   "platformy": [
+    "Windows"
+   ],
+   "stazeni": 0,
+   "recenze": [],
+   "hodnoceni": null,
+   "pocet_hodnoceni": 0,
+   "screenshoty": []
+  },
+  {
+   "id": "urban-valley",
+   "kod": "projekt-2ep-t03",
+   "typ": "projekt",
+   "skupina": 2,
+   "nazev": "Urban Valley",
+   "zadani": "",
+   "druh": "hra",
+   "zanr": "simulace",
+   "ikona": "🏙️",
+   "tym": "spulak-vit",
+   "namet": null,
+   "namet_text": "",
+   "featury": [
+    "Telefon s aplikacemi: mapa, banka, hodiny.",
+    "Garáž s auty.",
+    "Střídání dne a noci."
+   ],
+   "tech": "Python",
+   "repo": null,
+   "popis": "Open-world hra ve městě: vydělávej na brigádách a minihrách, kupuj auta, bydlení a vzhled postavy, střídá se den a noc.",
+   "release": {
+    "tag": "v1.0.0",
+    "jmeno": "Urban Valley 1.0.0",
+    "datum": "2026-12-17T07:30:24Z",
+    "url": null,
+    "poznamky": "První vydání hry **Urban Valley** – open-world 2D hry ve městě: chodíš (nebo jezdíš autem) po městě, pracuješ na brigádách a v trvalé práci, vyděláváš peníze a kupuješ si auta, bydlení a vzhled postavy.\n\n## Stažení a spuštění (Windows)\n\n1. Stáhni **`UrbanValley-windows.exe`** níže v sekci *Assets*.\n2. Spusť ho dvojklikem – nic se neinstaluje, hra je celá v jednom souboru.\n3. Windows při prvním spuštění nejspíš upozorní, že aplikaci nezná (SmartScreen) – klikni na **Další informace → Přesto spustit**. Hra není digitálně podepsaná, stejné hlášení ukazuje u každého takového programu. Některé antiviry můžou soubor zdržet ke kontrole.\n\n## Kde jsou uložené hry\n\nSavy a nastavení zabalené hry jsou v `%APPDATA%\\Urban Valley` (do adresního řádku Průzkumníka napiš `%APPDATA%\\Urban Valley`). Při aktualizaci na novější verzi `.exe` zůstanou zachované.\n\n## Ovládání\n\nWASD / šipky – pohyb, **E** – vstup do budovy / mluvit / nastoupit do auta, **X** – telefon, **H** – troubit, **ESC** – pauza, **F11** – celá obrazovka. Klávesy jde přenastavit v *Nastavení → Ovládání*.\n\n---\nVerze pro Mac zatím není – přijde v některém z dalších vydání.",
+    "soubory": [
+     {
+      "jmeno": "UrbanValley-windows.exe",
+      "velikost": 22318536,
+      "url": "https://github.com/senkyr/spsteam/releases/download/projekt-2ep-t03-v1.0.0/UrbanValley-windows.exe",
+      "platforma": "Windows",
+      "stazeni": 0
+     }
+    ]
+   },
+   "releasy": [
+    {
+     "tag": "v1.0.0",
+     "jmeno": "Urban Valley 1.0.0",
+     "datum": "2026-12-17T07:30:24Z",
+     "url": null,
+     "poznamky": "První vydání hry **Urban Valley** – open-world 2D hry ve městě: chodíš (nebo jezdíš autem) po městě, pracuješ na brigádách a v trvalé práci, vyděláváš peníze a kupuješ si auta, bydlení a vzhled postavy.\n\n## Stažení a spuštění (Windows)\n\n1. Stáhni **`UrbanValley-windows.exe`** níže v sekci *Assets*.\n2. Spusť ho dvojklikem – nic se neinstaluje, hra je celá v jednom souboru.\n3. Windows při prvním spuštění nejspíš upozorní, že aplikaci nezná (SmartScreen) – klikni na **Další informace → Přesto spustit**. Hra není digitálně podepsaná, stejné hlášení ukazuje u každého takového programu. Některé antiviry můžou soubor zdržet ke kontrole.\n\n## Kde jsou uložené hry\n\nSavy a nastavení zabalené hry jsou v `%APPDATA%\\Urban Valley` (do adresního řádku Průzkumníka napiš `%APPDATA%\\Urban Valley`). Při aktualizaci na novější verzi `.exe` zůstanou zachované.\n\n## Ovládání\n\nWASD / šipky – pohyb, **E** – vstup do budovy / mluvit / nastoupit do auta, **X** – telefon, **H** – troubit, **ESC** – pauza, **F11** – celá obrazovka. Klávesy jde přenastavit v *Nastavení → Ovládání*.\n\n---\nVerze pro Mac zatím není – přijde v některém z dalších vydání.",
+     "soubory": [
+      {
+       "jmeno": "UrbanValley-windows.exe",
+       "velikost": 22318536,
+       "url": "https://github.com/senkyr/spsteam/releases/download/projekt-2ep-t03-v1.0.0/UrbanValley-windows.exe",
+       "platforma": "Windows",
+       "stazeni": 0
+      }
+     ]
+    }
+   ],
+   "platformy": [
+    "Windows"
+   ],
+   "stazeni": 0,
+   "recenze": [],
+   "hodnoceni": null,
+   "pocet_hodnoceni": 0,
+   "screenshoty": []
+  },
+  {
+   "id": "total-krieg",
+   "kod": "projekt-2ep-t04",
+   "typ": "projekt",
+   "skupina": 2,
+   "nazev": "Total Krieg",
+   "zadani": "",
+   "druh": "hra",
+   "zanr": "strategie",
+   "ikona": "🪖",
+   "tym": "sitina-wales",
+   "namet": null,
+   "namet_text": "",
+   "featury": [
+    "Letadla a loďstvo.",
+    "Politická rozhodnutí.",
+    "Technologický strom."
+   ],
+   "tech": "Python",
+   "repo": null,
+   "popis": "Válčení, diplomacie a průmysl v polovině 20. století, inspirované Hearts of Iron.",
+   "release": {
+    "tag": "v0.1.1",
+    "jmeno": "Total Krieg v0.1.1",
+    "datum": "2026-12-17T07:21:40Z",
+    "url": null,
+    "poznamky": "",
+    "soubory": [
+     {
+      "jmeno": "Total-Krieg-windows.zip",
+      "velikost": 38116591,
+      "url": "https://github.com/senkyr/spsteam/releases/download/projekt-2ep-t04-v0.1.1/Total-Krieg-windows.zip",
+      "platforma": "Windows",
+      "stazeni": 0
+     }
+    ]
+   },
+   "releasy": [
+    {
+     "tag": "v0.1.1",
+     "jmeno": "Total Krieg v0.1.1",
+     "datum": "2026-12-17T07:21:40Z",
+     "url": null,
+     "poznamky": "",
+     "soubory": [
+      {
+       "jmeno": "Total-Krieg-windows.zip",
+       "velikost": 38116591,
+       "url": "https://github.com/senkyr/spsteam/releases/download/projekt-2ep-t04-v0.1.1/Total-Krieg-windows.zip",
+       "platforma": "Windows",
+       "stazeni": 0
+      }
+     ]
+    }
+   ],
+   "platformy": [
+    "Windows"
+   ],
+   "stazeni": 0,
+   "recenze": [],
+   "hodnoceni": null,
+   "pocet_hodnoceni": 0,
+   "screenshoty": []
+  },
+  {
+   "id": "hotel-lethe",
+   "kod": "projekt-2ep-t10",
+   "typ": "projekt",
+   "skupina": 2,
+   "nazev": "Hotel Lethe",
+   "zadani": "",
+   "druh": "hra",
+   "zanr": "horor",
+   "ikona": "🏨",
+   "tym": "pjentak-stiburek",
+   "namet": null,
+   "namet_text": "",
+   "featury": [
+    "Puzzly (hledání různých předmětů).",
+    "Různé schopnosti příšer.",
+    "Příběh."
+   ],
+   "tech": "Python",
+   "repo": null,
+   "popis": "Uteč ze strašidelného hotelu: plň úkoly, řeš hádanky a odhaluj příběh, který se skládá postupně.",
+   "release": {
+    "tag": "v1",
+    "jmeno": "Hotel Lethe EXE",
+    "datum": "2026-12-17T07:37:30Z",
+    "url": null,
+    "poznamky": "Snad \"funkční\" exáč.",
+    "soubory": [
+     {
+      "jmeno": "HotelTheFloorBelow.exe",
+      "velikost": 528884016,
+      "url": "https://github.com/senkyr/spsteam/releases/download/projekt-2ep-t10-v1/HotelTheFloorBelow.exe",
+      "platforma": "Windows",
+      "stazeni": 0
+     }
+    ]
+   },
+   "releasy": [
+    {
+     "tag": "v1",
+     "jmeno": "Hotel Lethe EXE",
+     "datum": "2026-12-17T07:37:30Z",
+     "url": null,
+     "poznamky": "Snad \"funkční\" exáč.",
+     "soubory": [
+      {
+       "jmeno": "HotelTheFloorBelow.exe",
+       "velikost": 528884016,
+       "url": "https://github.com/senkyr/spsteam/releases/download/projekt-2ep-t10-v1/HotelTheFloorBelow.exe",
+       "platforma": "Windows",
+       "stazeni": 0
+      }
+     ]
+    }
+   ],
+   "platformy": [
+    "Windows"
+   ],
+   "stazeni": 0,
+   "recenze": [],
+   "hodnoceni": null,
+   "pocet_hodnoceni": 0,
+   "screenshoty": []
+  },
+  {
+   "id": "football-manager",
+   "kod": "projekt-2ep-t11",
+   "typ": "projekt",
+   "skupina": 2,
+   "nazev": "Football Manager",
+   "zadani": "",
+   "druh": "hra",
+   "zanr": "sportovní",
+   "ikona": "🏟️",
+   "tym": "svadlak-mazac",
+   "namet": null,
+   "namet_text": "",
+   "featury": [
+    "Simulace zápasů — trenér nastaví sestavu a taktiku a zápas se odehraje.",
+    "Přestupy hráčů — nákup, prodej a nabídky za hráče.",
+    "Ligová sezóna — výsledky zápasů, tabulka a vývoj sezóny."
+   ],
+   "tech": "Python",
+   "repo": null,
+   "popis": "Fotbalová manažerská kariéra: vyber klub, řiď sestavu, přestupy a finance a doveď ho k úspěchu.",
+   "release": {
+    "tag": "1.0",
+    "jmeno": "Football Manager – v1.0.0",
+    "datum": "2026-12-17T07:42:13Z",
+    "url": null,
+    "poznamky": "🎮 Funkce hry\n- Správa fotbalového klubu\n- Sestavování základní jedenáctky\n- Simulace zápasů\n- Přestupy hráčů a správa financí\n- Rozvoj hráčů a mládežnická akademie\n- Evropské soutěže\n- Kariérní režim",
+    "soubory": [
+     {
+      "jmeno": "Football-Manager.exe",
+      "velikost": 112130893,
+      "url": "https://github.com/senkyr/spsteam/releases/download/projekt-2ep-t11-1.0/Football-Manager.exe",
+      "platforma": "Windows",
+      "stazeni": 0
+     }
+    ]
+   },
+   "releasy": [
+    {
+     "tag": "1.0",
+     "jmeno": "Football Manager – v1.0.0",
+     "datum": "2026-12-17T07:42:13Z",
+     "url": null,
+     "poznamky": "🎮 Funkce hry\n- Správa fotbalového klubu\n- Sestavování základní jedenáctky\n- Simulace zápasů\n- Přestupy hráčů a správa financí\n- Rozvoj hráčů a mládežnická akademie\n- Evropské soutěže\n- Kariérní režim",
+     "soubory": [
+      {
+       "jmeno": "Football-Manager.exe",
+       "velikost": 112130893,
+       "url": "https://github.com/senkyr/spsteam/releases/download/projekt-2ep-t11-1.0/Football-Manager.exe",
+       "platforma": "Windows",
+       "stazeni": 0
+      }
+     ]
+    }
+   ],
+   "platformy": [
+    "Windows"
+   ],
+   "stazeni": 0,
+   "recenze": [],
+   "hodnoceni": null,
+   "pocet_hodnoceni": 0,
+   "screenshoty": []
+  },
+  {
+   "id": "everhollow",
+   "kod": "projekt-2ep-t13",
+   "typ": "projekt",
+   "skupina": 2,
+   "nazev": "EverHollow",
+   "zadani": "",
+   "druh": "hra",
+   "zanr": "plošinovka",
+   "ikona": "🌲",
+   "tym": "prokop-vanura",
+   "namet": null,
+   "namet_text": "",
+   "featury": [
+    "Level design založený na hledání klíče, kterým se odemyká další level.",
+    "Ekonomika hry — sbírání coinů, které se dají utratit v „market“ levelu (každý 6. level) za armor, HP a zbraně.",
+    "Boss fighty s vlastním designem v každém 7. levelu, kde se využívá nakoupené vybavení."
+   ],
+   "tech": "Python",
+   "repo": null,
+   "popis": "Plošinovka s pixel-artovou atmosférou: hledej klíče k dalším levelům, sbírej mince na vybavení a poraž bosse.",
+   "release": {
+    "tag": "v1.0.0",
+    "jmeno": "EverHollow v1.0.0 — hratelná Windows verze",
+    "datum": "2026-12-17T07:21:40Z",
+    "url": null,
+    "poznamky": "EverHollow — hratelná Windows verze (tým 13, EPS podzim 2026)\n\nStáhni **EverHollow-windows.zip**, rozbal celou složku kamkoli na disk a spusť **EverHollow.exe**. Python ani žádná instalace nejsou potřeba — vše je zabalené uvnitř.\n\n### Co je ve složce\n- `EverHollow.exe` — hlavní hra (dvojklik, v menu zvol „Nová hra“)\n- `Vyzkouset-Brezovy-haj.bat`, `Vyzkouset-Fialovy-les.bat`, `Vyzkouset-Magical-Forest.bat`, `Vyzkouset-Prusmyk-zvonu.bat`, `Vyzkouset-Cernotrn.bat` — rychlé vyzkoušení jednotlivých krajin bez procházení celé hry\n- `Vyzkouset-ending.bat` — přehrání jednotlivých konců hry\n- `CTI-MNE.txt` — ovládání a poznámky\n\nPostup a nastavení se ukládají vedle `EverHollow.exe`. Náhledy krajin mají vlastní dočasné uložení a neovlivní hlavní hru.\n\n> Při prvním spuštění může Windows SmartScreen varovat, že `.exe` není podepsané — zvol „Více informací“ → „Přesto spustit“.",
+    "soubory": [
+     {
+      "jmeno": "EverHollow-windows.zip",
+      "velikost": 552230506,
+      "url": "https://github.com/senkyr/spsteam/releases/download/projekt-2ep-t13-v1.0.0/EverHollow-windows.zip",
+      "platforma": "Windows",
+      "stazeni": 0
+     }
+    ]
+   },
+   "releasy": [
+    {
+     "tag": "v1.0.0",
+     "jmeno": "EverHollow v1.0.0 — hratelná Windows verze",
+     "datum": "2026-12-17T07:21:40Z",
+     "url": null,
+     "poznamky": "EverHollow — hratelná Windows verze (tým 13, EPS podzim 2026)\n\nStáhni **EverHollow-windows.zip**, rozbal celou složku kamkoli na disk a spusť **EverHollow.exe**. Python ani žádná instalace nejsou potřeba — vše je zabalené uvnitř.\n\n### Co je ve složce\n- `EverHollow.exe` — hlavní hra (dvojklik, v menu zvol „Nová hra“)\n- `Vyzkouset-Brezovy-haj.bat`, `Vyzkouset-Fialovy-les.bat`, `Vyzkouset-Magical-Forest.bat`, `Vyzkouset-Prusmyk-zvonu.bat`, `Vyzkouset-Cernotrn.bat` — rychlé vyzkoušení jednotlivých krajin bez procházení celé hry\n- `Vyzkouset-ending.bat` — přehrání jednotlivých konců hry\n- `CTI-MNE.txt` — ovládání a poznámky\n\nPostup a nastavení se ukládají vedle `EverHollow.exe`. Náhledy krajin mají vlastní dočasné uložení a neovlivní hlavní hru.\n\n> Při prvním spuštění může Windows SmartScreen varovat, že `.exe` není podepsané — zvol „Více informací“ → „Přesto spustit“.",
+     "soubory": [
+      {
+       "jmeno": "EverHollow-windows.zip",
+       "velikost": 552230506,
+       "url": "https://github.com/senkyr/spsteam/releases/download/projekt-2ep-t13-v1.0.0/EverHollow-windows.zip",
+       "platforma": "Windows",
+       "stazeni": 0
+      }
+     ]
+    }
+   ],
+   "platformy": [
+    "Windows"
+   ],
+   "stazeni": 0,
+   "recenze": [],
+   "hodnoceni": null,
+   "pocet_hodnoceni": 0,
+   "screenshoty": []
+  },
+  {
+   "id": "eduboard",
+   "kod": "projekt-2ep-t14",
+   "typ": "projekt",
+   "skupina": 2,
+   "nazev": "EduBoard",
+   "zadani": "",
+   "druh": "aplikace",
+   "zanr": "vzdělávání",
+   "ikona": "🎓",
+   "tym": "prouza-prusek",
+   "namet": null,
+   "namet_text": "",
+   "featury": [
+    "Role & login — oddělená rozhraní a oprávnění pro učitele (zápis známek, rozvrh) a studenty (přehled, průměry).",
+    "Žákovská knížka — přehled známek s váhou 1–10 a okamžitým výpočtem váženého průměru.",
+    "Rozvrh hodin — týdenní mřížka načítaná ze serveru s učebnou a učitelem."
+   ],
+   "tech": "Python",
+   "repo": null,
+   "popis": "Desktopový školní informační systém: známky s váženým průměrem a rozvrh pro učitele i studenty, data na serveru.",
+   "release": {
+    "tag": "Windows",
+    "jmeno": "EduBoard 1.0.0.",
+    "datum": "2026-12-17T07:34:08Z",
+    "url": null,
+    "poznamky": "Je to lepší než Bakaláři, které stále nefungují.",
+    "soubory": [
+     {
+      "jmeno": "EduBoard.exe",
+      "velikost": 34404690,
+      "url": "https://github.com/senkyr/spsteam/releases/download/projekt-2ep-t14-Windows/EduBoard.exe",
+      "platforma": "Windows",
+      "stazeni": 0
+     }
+    ]
+   },
+   "releasy": [
+    {
+     "tag": "Windows",
+     "jmeno": "EduBoard 1.0.0.",
+     "datum": "2026-12-17T07:34:08Z",
+     "url": null,
+     "poznamky": "Je to lepší než Bakaláři, které stále nefungují.",
+     "soubory": [
+      {
+       "jmeno": "EduBoard.exe",
+       "velikost": 34404690,
+       "url": "https://github.com/senkyr/spsteam/releases/download/projekt-2ep-t14-Windows/EduBoard.exe",
+       "platforma": "Windows",
+       "stazeni": 0
+      }
+     ]
+    }
+   ],
+   "platformy": [
+    "Windows"
+   ],
+   "stazeni": 0,
+   "recenze": [],
+   "hodnoceni": null,
+   "pocet_hodnoceni": 0,
+   "screenshoty": []
   }
  ],
  "tymy": [
@@ -8581,6 +9057,33 @@ window.SPSTEAM = {
    "nazev": "Vít + Mazáč",
    "clenove": [
     "Vít",
+    "Mazáč"
+   ],
+   "skupina": 2
+  },
+  {
+   "id": "spulak-vit",
+   "nazev": "Špulák + Vít",
+   "clenove": [
+    "Špulák",
+    "Vít"
+   ],
+   "skupina": 2
+  },
+  {
+   "id": "pjentak-stiburek",
+   "nazev": "Pjentak + Stiburek",
+   "clenove": [
+    "Pjentak",
+    "Stiburek"
+   ],
+   "skupina": 2
+  },
+  {
+   "id": "svadlak-mazac",
+   "nazev": "Švadlák + Mazáč",
+   "clenove": [
+    "Švadlák",
     "Mazáč"
    ],
    "skupina": 2

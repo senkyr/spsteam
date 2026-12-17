@@ -92,6 +92,9 @@
     var t = tymNametnika(h);
     return t ? '<a href="#/tym/' + t + '">' + esc(h.namet) + "</a>" : esc(h.namet);
   }
+  // Pololetní projekt dvojice: vlastní téma z pitche, bez námětu spolužáka a bez recenzí.
+  function jeProjekt(h) { return h.typ === "projekt"; }
+  function puvodText(h) { return jeProjekt(h) ? "pololetní projekt" : "na námět: " + h.namet; }
   function inicialy(t) { return t.clenove.map(function (c) { return c.charAt(0); }).join(""); }
   function stitkyHtml(h, odkazy) {
     var s = [
@@ -99,6 +102,7 @@
       ["", velkym(h.zanr), "zanr=" + encodeURIComponent(h.zanr)]
     ];
     if (h.tech) s.push(["", h.tech, "q=" + encodeURIComponent(h.tech.split(",")[0])]);
+    if (jeProjekt(h)) s.push(["typ-projekt", "Pololetní projekt", "typ=projekt"]);
     return '<span class="stitky">' + s.map(function (x) {
       return odkazy ? '<a class="stitek ' + x[0] + '" href="#/obchod?' + x[2] + '">' + esc(x[1]) + "</a>" : '<span class="stitek ' + x[0] + '">' + esc(x[1]) + "</span>";
     }).join("") + "</span>";
@@ -116,7 +120,7 @@
     var r = h.release;
     return '<a class="radek" href="#/hra/' + h.id + '">' + obal(h) +
       '<div><div class="nazev">' + esc(h.nazev) + "</div>" +
-      '<div class="meta">' + esc(tymJmeno(h.tym)) + " · na námět: " + esc(h.namet) +
+      '<div class="meta">' + esc(tymJmeno(h.tym)) + " · " + esc(puvodText(h)) +
       (r ? " · vydáno " + datum(r.datum, true) : "") + "</div>" +
       '<div style="margin-top:.3rem">' + stitkyHtml(h, false) + "</div></div>" +
       '<div class="vpravo">' + hodnoceniHtml(h, true) + cenaHtml() + "</div></a>";
@@ -186,12 +190,19 @@
     var hry = HRY.filter(function (h) { return h.druh === "hra"; }).sort(RAZENI.hodnoceni[1]);
     var apky = HRY.filter(function (h) { return h.druh === "aplikace"; }).sort(RAZENI.hodnoceni[1]);
     var nRec = HRY.reduce(function (s, h) { return s + h.recenze.length; }, 0);
+    var projekty = HRY.filter(jeProjekt).sort(RAZENI.nazev[1]);
+    var nNamet = HRY.length - projekty.length;
     var html = '<section class="banner"><h1>Zimní výprodej SPŠteam</h1>' +
-      "<p>" + HRY.length + " her a aplikací, které ve dvojicích vytvořili studenti 2.EP podle námětů svých spolužáků. " +
+      "<p>" + HRY.length + " her a aplikací, které ve dvojicích vytvořili studenti 2.EP: " +
+      nNamet + " " + sklonuj(nNamet, "podle námětu", "podle námětů", "podle námětů") + " svých spolužáků" +
+      (projekty.length ? " a " + projekty.length + " " + sklonuj(projekty.length, "pololetní projekt", "pololetní projekty", "pololetních projektů") +
+        " s vlastním tématem" : "") + ". " +
       nRec + " " + sklonuj(nRec, "recenze", "recenze", "recenzí") + " z release day. Všechno ke stažení zdarma.</p>" +
       '<span class="stitek-sleva">−100 %</span></section>';
     html += '<section class="sekce"><div class="sekce-hlavicka"><h2>Doporučujeme</h2></div><div class="karusel" id="karusel"></div></section>';
     html += sekceRada("Čerstvé aktualizace", nejnovejsi, "#/obchod?razeni=nejnovejsi");
+    if (projekty.length) html += sekceRada("Pololetní projekty dvojic", projekty, "#/obchod?typ=projekt&razeni=nazev",
+      "Vlastní témata, která si dvojice vybraly a vyvíjely celé pololetí. Recenze a hodnocení zatím nemají.");
     html += sekceRada("Nejlépe hodnocené hry", hry, "#/obchod?druh=hra&razeni=hodnoceni");
     html += sekceRada("Aplikace", apky, "#/obchod?druh=aplikace&razeni=hodnoceni");
     [1, 2].forEach(function (sk) {
@@ -202,9 +213,10 @@
     obsah.innerHTML = html;
     karusel(top);
   }
-  function sekceRada(nadpis, seznam, odkaz) {
+  function sekceRada(nadpis, seznam, odkaz, podnadpis) {
     return '<section class="sekce"><div class="sekce-hlavicka"><h2>' + esc(nadpis) + "</h2>" +
-      (odkaz ? '<a href="' + odkaz + '">Zobrazit vše →</a>' : "") + '</div><div class="rada">' +
+      (odkaz ? '<a href="' + odkaz + '">Zobrazit vše →</a>' : "") + "</div>" +
+      (podnadpis ? '<p class="sekce-popis">' + esc(podnadpis) + "</p>" : "") + '<div class="rada">' +
       seznam.map(karta).join("") + "</div></section>";
   }
   function karusel(seznam) {
@@ -217,7 +229,7 @@
       el.innerHTML = '<a class="karusel-snimek" href="#/hra/' + h.id + '" style="color:inherit;text-decoration:none">' +
         obal(h, { velky: true, img: h.screenshoty[0] }) +
         '<div class="karusel-info"><h3>' + esc(h.nazev) + "</h3>" +
-        '<div style="color:var(--text-slaby);font-size:.9rem">' + esc(tymJmeno(h.tym)) + " · na námět: " + esc(h.namet) + "</div>" +
+        '<div style="color:var(--text-slaby);font-size:.9rem">' + esc(tymJmeno(h.tym)) + " · " + esc(puvodText(h)) + "</div>" +
         (rec ? '<p class="citat">„' + esc(rec.citat) + "“</p>" : "") +
         stitkyHtml(h, false) +
         '<div class="spodek">' + hodnoceniHtml(h) + cenaHtml() + "</div></div></a>" +
@@ -248,7 +260,7 @@
   function stranaObchod(p) {
     var stav = {
       q: p.q || "", razeni: RAZENI[p.razeni] ? p.razeni : (p.q ? "relevance" : "hodnoceni"),
-      druh: p.druh || "", zanr: p.zanr || "", skupina: p.skupina || "", platforma: p.platforma || ""
+      druh: p.druh || "", typ: p.typ || "", zanr: p.zanr || "", skupina: p.skupina || "", platforma: p.platforma || ""
     };
     var zanry = Array.from(new Set(HRY.map(function (h) { return h.zanr; }))).sort(function (a, b) { return a.localeCompare(b, "cs"); });
     var platformy = Array.from(new Set([].concat.apply([], HRY.map(function (h) { return h.platformy; })))).sort();
@@ -265,6 +277,7 @@
       }).join("") + "</select></label></div>" +
       '<div class="vysledky-pocet" id="k-pocet" aria-live="polite"></div><div id="k-seznam"></div></div>' +
       '<aside class="panel filtry" aria-label="Filtry"><details id="k-filtry"><summary>Filtry <span id="k-aktivni"></span></summary><h3>Druh</h3>' + volby("druh", [["", "Vše"], ["hra", "Hry"], ["aplikace", "Aplikace"]]) +
+      "<h3>Projekt</h3>" + volby("typ", [["", "Vše"], ["experiment", "Na námět spolužáka"], ["projekt", "Pololetní projekt"]]) +
       "<h3>Žánr</h3>" + volby("zanr", [["", "Vše"]].concat(zanry.map(function (z) { return [z, velkym(z)]; }))) +
       "<h3>Skupina</h3>" + volby("skupina", [["", "Obě"], ["1", "Skupina 1"], ["2", "Skupina 2"]]) +
       "<h3>Platforma</h3>" + volby("platforma", [["", "Vše"]].concat(platformy.map(function (x) { return [x, x]; }))) +
@@ -274,12 +287,12 @@
     var seznamEl = document.getElementById("k-seznam"), pocetEl = document.getElementById("k-pocet");
     function prekresli() {
       var vys = hledej(stav.q, HRY).filter(function (h) {
-        return (!stav.druh || h.druh === stav.druh) && (!stav.zanr || h.zanr === stav.zanr) &&
+        return (!stav.druh || h.druh === stav.druh) && (!stav.typ || (h.typ || "experiment") === stav.typ) && (!stav.zanr || h.zanr === stav.zanr) &&
           (!stav.skupina || String(h.skupina) === stav.skupina) && (!stav.platforma || h.platformy.indexOf(stav.platforma) >= 0);
       });
       if (RAZENI[stav.razeni][1]) vys.sort(RAZENI[stav.razeni][1]);
       pocetEl.textContent = vys.length + " " + sklonuj(vys.length, "výsledek", "výsledky", "výsledků");
-      var aktivni = ["druh", "zanr", "skupina", "platforma"].filter(function (k) { return stav[k]; }).length;
+      var aktivni = ["druh", "typ", "zanr", "skupina", "platforma"].filter(function (k) { return stav[k]; }).length;
       document.getElementById("k-aktivni").textContent = aktivni ? "(" + aktivni + ")" : "";
       seznamEl.innerHTML = vys.length ? vys.map(radek).join("") : '<div class="prazdno">Nic takového tu zatím není. Zkus jiné hledání. ☃</div>';
       var q = Object.keys(stav).filter(function (k) { return stav[k]; }).map(function (k) { return k + "=" + encodeURIComponent(stav[k]); }).join("&");
@@ -342,7 +355,8 @@
       "<dt>Hodnocení</dt><dd>" + hodnoceniHtml(h) + "</dd>" +
       "<dt>Vydáno</dt><dd>" + (r ? datum(r.datum) : "zatím ne") + "</dd>" +
       '<dt>Vývojáři</dt><dd><a href="#/tym/' + h.tym + '">' + esc(t ? t.nazev : h.tym) + "</a></dd>" +
-      "<dt>Na námět</dt><dd>" + nametHtml(h) + "</dd>" +
+      (jeProjekt(h) ? '<dt>Projekt</dt><dd><a href="#/obchod?typ=projekt">Pololetní projekt</a>, vlastní téma</dd>' :
+        "<dt>Na námět</dt><dd>" + nametHtml(h) + "</dd>") +
       "<dt>Skupina</dt><dd>" + h.skupina + "</dd>" +
       (h.tech ? "<dt>Technologie</dt><dd>" + esc(h.tech) + "</dd>" : "") +
       (h.platformy.length ? "<dt>Platformy</dt><dd>" + esc(h.platformy.join(", ")) + "</dd>" : "") +
@@ -351,13 +365,16 @@
     html += '<div class="hra-dolni"><div>';
     html += '<section class="stahnout" id="stahnout"><h2>Stáhnout ' + esc(h.nazev) + "</h2>";
     if (r && r.soubory.length) {
-      html += '<div class="verze">Verze ' + esc(r.tag) + " · " + datum(r.datum) + ' · <a href="' + esc(r.url) + '" rel="noopener" target="_blank">release na GitHubu</a></div>' +
+      html += '<div class="verze">Verze ' + esc(r.tag) + " · " + datum(r.datum) +
+        (r.url ? ' · <a href="' + esc(r.url) + '" rel="noopener" target="_blank">release na GitHubu</a>' : "") + "</div>" +
         r.soubory.map(souborHtml).join("") +
         '<p class="upozorneni">Studentské buildy nejsou digitálně podepsané, Windows SmartScreen se proto může zeptat, jestli je opravdu spustit (Další informace → Přesto spustit). ZIP před spuštěním rozbal.</p>';
     } else {
       html += '<p>Tým zatím nevydal soubor ke stažení.</p>';
     }
-    html += '<p style="margin:.6rem 0 0"><a class="btn-druhy" href="https://github.com/' + esc(h.repo) + '" rel="noopener" target="_blank">⌨ Zdrojový kód na GitHubu</a></p></section>';
+    // Repa pololetních projektů jsou privátní, odkaz na zdrojový kód by návštěvníkovi nefungoval.
+    if (h.repo) html += '<p style="margin:.6rem 0 0"><a class="btn-druhy" href="https://github.com/' + esc(h.repo) + '" rel="noopener" target="_blank">⌨ Zdrojový kód na GitHubu</a></p>';
+    html += "</section>";
 
     if (r && r.poznamky) html += '<section class="blok"><h2>Co je nového ve verzi ' + esc(r.tag) + '</h2><div class="poznamky">' + poznamkyHtml(r.poznamky) + "</div></section>";
     var starsi = h.releasy.filter(function (x) { return !r || x.tag !== r.tag; });
@@ -368,11 +385,18 @@
           x.soubory.map(souborHtml).join("") + (x.poznamky ? '<div class="poznamky">' + poznamkyHtml(x.poznamky) + "</div>" : "") + "</details>";
       }).join("") + "</section>";
     }
-    html += recenzeHtml(h);
+    html += jeProjekt(h) ? '<section class="blok" id="recenze"><h2>Recenze</h2><p>Pololetní projekty se zatím nerecenzovaly.</p></section>' : recenzeHtml(h);
     html += "</div><div>";
-    html += '<section class="blok"><h2>Původní námět</h2><p style="margin:0 0 .6rem;font-size:.9rem">Na námět: <b>' + nametHtml(h) +
-      "</b> · původní zadání: <i>" + esc(h.zadani) + "</i></p>" +
-      (h.namet_text ? '<blockquote class="namet-text">' + esc(h.namet_text) + "</blockquote>" : "") + "</section>";
+    if (jeProjekt(h)) {
+      html += '<section class="blok"><h2>O projektu</h2><p style="margin:0 0 .6rem;font-size:.9rem">Pololetní projekt dvojice s vlastním tématem, podzim 2026. ' +
+        "Téma si dvojice vybrala sama a představila ho v pitchi na začátku pololetí.</p>" +
+        (h.featury && h.featury.length ? '<h3 class="featury-nadpis">Hlavní featury z pitche</h3><ul class="featury">' +
+          h.featury.map(function (f) { return "<li>" + esc(f) + "</li>"; }).join("") + "</ul>" : "") + "</section>";
+    } else {
+      html += '<section class="blok"><h2>Původní námět</h2><p style="margin:0 0 .6rem;font-size:.9rem">Na námět: <b>' + nametHtml(h) +
+        "</b> · původní zadání: <i>" + esc(h.zadani) + "</i></p>" +
+        (h.namet_text ? '<blockquote class="namet-text">' + esc(h.namet_text) + "</blockquote>" : "") + "</section>";
+    }
     html += '<section class="blok"><h2>Vývojáři</h2>' + (t ? tymKarta(t) : "") + "</section>";
     var dalsi = HRY.filter(function (x) { return x.tym === h.tym && x.id !== h.id; });
     if (dalsi.length) html += '<section class="blok"><h2>Další od týmu</h2><div class="mrizka">' + dalsi.map(karta).join("") + "</div></section>";
