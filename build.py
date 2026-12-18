@@ -87,7 +87,7 @@ POLOLETI = {
     "projekt-2ep-t13": ("v1.0.0", "EverHollow", "hra", "plošinovka", "🌲",
                         "Plošinovka s pixel-artovou atmosférou: hledej klíče k dalším levelům, sbírej "
                         "mince na vybavení a poraž bosse."),
-    "projekt-2ep-t14": ("Windows", "EduBoard", "aplikace", "vzdělávání", "🎓",
+    "projekt-2ep-t14": ("v1.0.0", "EduBoard", "aplikace", "vzdělávání", "🎓",
                         "Desktopový školní informační systém: známky s váženým průměrem a rozvrh "
                         "pro učitele i studenty, data na serveru."),
 }

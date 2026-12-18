@@ -1,5 +1,5 @@
 window.SPSTEAM = {
- "vygenerovano": "2026-12-17T08:39:56+00:00",
+ "vygenerovano": "2026-12-18T09:11:21+00:00",
  "doporucene": [
   "simulator-cisteni-vzduchu"
  ],
@@ -32,7 +32,7 @@ window.SPSTEAM = {
       "velikost": 14260485,
       "url": "https://github.com/KrocilV25/Z28-Conwayova-hra-ivota/releases/download/simulator/ConwayGameOfLife.exe",
       "platforma": "Windows",
-      "stazeni": 20
+      "stazeni": 22
      }
     ]
    },
@@ -49,7 +49,7 @@ window.SPSTEAM = {
        "velikost": 14260485,
        "url": "https://github.com/KrocilV25/Z28-Conwayova-hra-ivota/releases/download/simulator/ConwayGameOfLife.exe",
        "platforma": "Windows",
-       "stazeni": 20
+       "stazeni": 22
       }
      ]
     },
@@ -65,7 +65,7 @@ window.SPSTEAM = {
        "velikost": 15977412,
        "url": "https://github.com/KrocilV25/Z28-Conwayova-hra-ivota/releases/download/Life/ConwayGameOfLife.exe",
        "platforma": "Windows",
-       "stazeni": 111
+       "stazeni": 112
       }
      ]
     }
@@ -73,7 +73,7 @@ window.SPSTEAM = {
    "platformy": [
     "Windows"
    ],
-   "stazeni": 131,
+   "stazeni": 134,
    "recenze": [
     {
      "role": "hrac",
@@ -372,7 +372,7 @@ window.SPSTEAM = {
       "velikost": 16012905,
       "url": "https://github.com/konecnym25/Zombie-Survival/releases/download/Survival/ZombieSurvival.exe",
       "platforma": "Windows",
-      "stazeni": 111
+      "stazeni": 114
      }
     ]
    },
@@ -397,7 +397,7 @@ window.SPSTEAM = {
        "velikost": 16012905,
        "url": "https://github.com/konecnym25/Zombie-Survival/releases/download/Survival/ZombieSurvival.exe",
        "platforma": "Windows",
-       "stazeni": 111
+       "stazeni": 114
       }
      ]
     }
@@ -405,7 +405,7 @@ window.SPSTEAM = {
    "platformy": [
     "Windows"
    ],
-   "stazeni": 111,
+   "stazeni": 114,
    "recenze": [
     {
      "role": "autor",
@@ -697,7 +697,7 @@ window.SPSTEAM = {
       "velikost": 11347142,
       "url": "https://github.com/kasmanf25/Schranka_Ram/releases/download/latest/SchrankaRam.exe",
       "platforma": "Windows",
-      "stazeni": 100
+      "stazeni": 101
      }
     ]
    },
@@ -714,7 +714,7 @@ window.SPSTEAM = {
        "velikost": 11347142,
        "url": "https://github.com/kasmanf25/Schranka_Ram/releases/download/latest/SchrankaRam.exe",
        "platforma": "Windows",
-       "stazeni": 100
+       "stazeni": 101
       }
      ]
     }
@@ -722,7 +722,7 @@ window.SPSTEAM = {
    "platformy": [
     "Windows"
    ],
-   "stazeni": 100,
+   "stazeni": 101,
    "recenze": [
     {
      "role": "hrac",
@@ -971,7 +971,7 @@ window.SPSTEAM = {
       "velikost": 49002269,
       "url": "https://github.com/kasmanf25/Rubiks-cube-solver/releases/download/v2.0.0/RubiksCubeSolver.exe",
       "platforma": "Windows",
-      "stazeni": 42
+      "stazeni": 44
      }
     ]
    },
@@ -988,7 +988,7 @@ window.SPSTEAM = {
        "velikost": 49002269,
        "url": "https://github.com/kasmanf25/Rubiks-cube-solver/releases/download/v2.0.0/RubiksCubeSolver.exe",
        "platforma": "Windows",
-       "stazeni": 42
+       "stazeni": 44
       }
      ]
     },
@@ -1004,7 +1004,7 @@ window.SPSTEAM = {
        "velikost": 45175941,
        "url": "https://github.com/kasmanf25/Rubiks-cube-solver/releases/download/v1.0.0/RubiksCubeSolver.exe",
        "platforma": "Windows",
-       "stazeni": 99
+       "stazeni": 100
       }
      ]
     }
@@ -1012,7 +1012,7 @@ window.SPSTEAM = {
    "platformy": [
     "Windows"
    ],
-   "stazeni": 141,
+   "stazeni": 144,
    "recenze": [
     {
      "role": "autor",
@@ -1318,14 +1318,14 @@ window.SPSTEAM = {
       "velikost": 15794626,
       "url": "https://github.com/lubinao25/AlchymistovaDilna/releases/download/V1.0.1/AlchymistovaDilna-windows.zip",
       "platforma": "Windows",
-      "stazeni": 11
+      "stazeni": 12
      },
      {
       "jmeno": "AlchymistovaDilna.exe",
       "velikost": 15996188,
       "url": "https://github.com/lubinao25/AlchymistovaDilna/releases/download/V1.0.1/AlchymistovaDilna.exe",
       "platforma": "Windows",
-      "stazeni": 6
+      "stazeni": 9
      }
     ]
    },
@@ -1342,14 +1342,14 @@ window.SPSTEAM = {
        "velikost": 15794626,
        "url": "https://github.com/lubinao25/AlchymistovaDilna/releases/download/V1.0.1/AlchymistovaDilna-windows.zip",
        "platforma": "Windows",
-       "stazeni": 11
+       "stazeni": 12
       },
       {
        "jmeno": "AlchymistovaDilna.exe",
        "velikost": 15996188,
        "url": "https://github.com/lubinao25/AlchymistovaDilna/releases/download/V1.0.1/AlchymistovaDilna.exe",
        "platforma": "Windows",
-       "stazeni": 6
+       "stazeni": 9
       }
      ]
     },
@@ -1365,7 +1365,7 @@ window.SPSTEAM = {
        "velikost": 15980955,
        "url": "https://github.com/lubinao25/AlchymistovaDilna/releases/download/Release/AlchymistovaDilna.exe",
        "platforma": "Windows",
-       "stazeni": 100
+       "stazeni": 101
       }
      ]
     }
@@ -1373,7 +1373,7 @@ window.SPSTEAM = {
    "platformy": [
     "Windows"
    ],
-   "stazeni": 117,
+   "stazeni": 122,
    "recenze": [
     {
      "role": "hrac",
@@ -1669,7 +1669,7 @@ window.SPSTEAM = {
       "velikost": 78383581,
       "url": "https://github.com/lubinao25/3DVoxelchess/releases/download/V1.0.1/VoxelChess.Game.exe",
       "platforma": "Windows",
-      "stazeni": 46
+      "stazeni": 49
      }
     ]
    },
@@ -1686,7 +1686,7 @@ window.SPSTEAM = {
        "velikost": 78383581,
        "url": "https://github.com/lubinao25/3DVoxelchess/releases/download/V1.0.1/VoxelChess.Game.exe",
        "platforma": "Windows",
-       "stazeni": 46
+       "stazeni": 49
       }
      ]
     },
@@ -1702,7 +1702,7 @@ window.SPSTEAM = {
        "velikost": 162304,
        "url": "https://github.com/lubinao25/3DVoxelchess/releases/download/Release/VoxelChess.Game.exe",
        "platforma": "Windows",
-       "stazeni": 95
+       "stazeni": 96
       }
      ]
     }
@@ -1710,7 +1710,7 @@ window.SPSTEAM = {
    "platformy": [
     "Windows"
    ],
-   "stazeni": 141,
+   "stazeni": 145,
    "recenze": [
     {
      "role": "hrac",
@@ -1959,14 +1959,14 @@ window.SPSTEAM = {
       "velikost": 286773291,
       "url": "https://github.com/kupecj25/Zvukov-editor/releases/download/v0.3.0/Z18-Studio-win-arm64.exe",
       "platforma": "Windows",
-      "stazeni": 14
+      "stazeni": 16
      },
      {
       "jmeno": "Z18-Studio-win-x64.exe",
       "velikost": 290619972,
       "url": "https://github.com/kupecj25/Zvukov-editor/releases/download/v0.3.0/Z18-Studio-win-x64.exe",
       "platforma": "Windows",
-      "stazeni": 7
+      "stazeni": 8
      }
     ]
    },
@@ -1983,14 +1983,14 @@ window.SPSTEAM = {
        "velikost": 286773291,
        "url": "https://github.com/kupecj25/Zvukov-editor/releases/download/v0.3.0/Z18-Studio-win-arm64.exe",
        "platforma": "Windows",
-       "stazeni": 14
+       "stazeni": 16
       },
       {
        "jmeno": "Z18-Studio-win-x64.exe",
        "velikost": 290619972,
        "url": "https://github.com/kupecj25/Zvukov-editor/releases/download/v0.3.0/Z18-Studio-win-x64.exe",
        "platforma": "Windows",
-       "stazeni": 7
+       "stazeni": 8
       }
      ]
     },
@@ -2006,21 +2006,21 @@ window.SPSTEAM = {
        "velikost": 182,
        "url": "https://github.com/kupecj25/Zvukov-editor/releases/download/v0.2.0/SHA256SUMS.txt",
        "platforma": null,
-       "stazeni": 3
+       "stazeni": 4
       },
       {
        "jmeno": "Z18-Studio-win-arm64.exe",
        "velikost": 286768972,
        "url": "https://github.com/kupecj25/Zvukov-editor/releases/download/v0.2.0/Z18-Studio-win-arm64.exe",
        "platforma": "Windows",
-       "stazeni": 92
+       "stazeni": 93
       },
       {
        "jmeno": "Z18-Studio-win-x64.exe",
        "velikost": 290615652,
        "url": "https://github.com/kupecj25/Zvukov-editor/releases/download/v0.2.0/Z18-Studio-win-x64.exe",
        "platforma": "Windows",
-       "stazeni": 12
+       "stazeni": 13
       }
      ]
     }
@@ -2028,7 +2028,7 @@ window.SPSTEAM = {
    "platformy": [
     "Windows"
    ],
-   "stazeni": 128,
+   "stazeni": 134,
    "recenze": [
     {
      "role": "hrac",
@@ -2261,14 +2261,14 @@ window.SPSTEAM = {
       "velikost": 42379418,
       "url": "https://github.com/kupecj25/Chcete-byt-milion-em/releases/download/v1/Milionar-1.0.0-Windows-x64.zip",
       "platforma": "Windows",
-      "stazeni": 101
+      "stazeni": 102
      },
      {
       "jmeno": "Milionar-1.0.0.zip",
       "velikost": 124079111,
       "url": "https://github.com/kupecj25/Chcete-byt-milion-em/releases/download/v1/Milionar-1.0.0.zip",
       "platforma": "Windows",
-      "stazeni": 4
+      "stazeni": 5
      }
     ]
    },
@@ -2285,14 +2285,14 @@ window.SPSTEAM = {
        "velikost": 42379418,
        "url": "https://github.com/kupecj25/Chcete-byt-milion-em/releases/download/v1/Milionar-1.0.0-Windows-x64.zip",
        "platforma": "Windows",
-       "stazeni": 101
+       "stazeni": 102
       },
       {
        "jmeno": "Milionar-1.0.0.zip",
        "velikost": 124079111,
        "url": "https://github.com/kupecj25/Chcete-byt-milion-em/releases/download/v1/Milionar-1.0.0.zip",
        "platforma": "Windows",
-       "stazeni": 4
+       "stazeni": 5
       }
      ]
     }
@@ -2300,7 +2300,7 @@ window.SPSTEAM = {
    "platformy": [
     "Windows"
    ],
-   "stazeni": 105,
+   "stazeni": 107,
    "recenze": [
     {
      "role": "hrac",
@@ -2549,7 +2549,7 @@ window.SPSTEAM = {
       "velikost": 16270026,
       "url": "https://github.com/jarkovskym25/Z-16_Music_player/releases/download/v1.1.0/main.exe",
       "platforma": "Windows",
-      "stazeni": 14
+      "stazeni": 17
      }
     ]
    },
@@ -2566,7 +2566,7 @@ window.SPSTEAM = {
        "velikost": 16270026,
        "url": "https://github.com/jarkovskym25/Z-16_Music_player/releases/download/v1.1.0/main.exe",
        "platforma": "Windows",
-       "stazeni": 14
+       "stazeni": 17
       }
      ]
     },
@@ -2582,7 +2582,7 @@ window.SPSTEAM = {
        "velikost": 13541420,
        "url": "https://github.com/jarkovskym25/Z-16_Music_player/releases/download/v1.0.0/main.exe",
        "platforma": "Windows",
-       "stazeni": 85
+       "stazeni": 86
       }
      ]
     }
@@ -2590,7 +2590,7 @@ window.SPSTEAM = {
    "platformy": [
     "Windows"
    ],
-   "stazeni": 99,
+   "stazeni": 103,
    "recenze": [
     {
      "role": "hrac",
@@ -2779,7 +2779,7 @@ window.SPSTEAM = {
       "velikost": 5542652,
       "url": "https://github.com/duchatschm25/Z17-h-d-n-k-du/releases/download/v1.1.0/hry.exe",
       "platforma": "Windows",
-      "stazeni": 27
+      "stazeni": 28
      }
     ]
    },
@@ -2796,7 +2796,7 @@ window.SPSTEAM = {
        "velikost": 5542652,
        "url": "https://github.com/duchatschm25/Z17-h-d-n-k-du/releases/download/v1.1.0/hry.exe",
        "platforma": "Windows",
-       "stazeni": 27
+       "stazeni": 28
       }
      ]
     },
@@ -2812,14 +2812,14 @@ window.SPSTEAM = {
        "velikost": 5542342,
        "url": "https://github.com/duchatschm25/Z17-h-d-n-k-du/releases/download/v1.0.0/hry.exe",
        "platforma": "Windows",
-       "stazeni": 82
+       "stazeni": 83
       },
       {
        "jmeno": "hry.py",
        "velikost": 1885,
        "url": "https://github.com/duchatschm25/Z17-h-d-n-k-du/releases/download/v1.0.0/hry.py",
        "platforma": null,
-       "stazeni": 4
+       "stazeni": 5
       }
      ]
     }
@@ -2827,7 +2827,7 @@ window.SPSTEAM = {
    "platformy": [
     "Windows"
    ],
-   "stazeni": 113,
+   "stazeni": 116,
    "recenze": [
     {
      "role": "hrac",
@@ -3119,7 +3119,7 @@ window.SPSTEAM = {
       "velikost": 23824637,
       "url": "https://github.com/maissnerl25/2.EP-sk1-23-pepuv-obchod/releases/download/v1.0.0/JosefuvObchod.exe",
       "platforma": "Windows",
-      "stazeni": 82
+      "stazeni": 83
      }
     ]
    },
@@ -3136,7 +3136,7 @@ window.SPSTEAM = {
        "velikost": 23824637,
        "url": "https://github.com/maissnerl25/2.EP-sk1-23-pepuv-obchod/releases/download/v1.0.0/JosefuvObchod.exe",
        "platforma": "Windows",
-       "stazeni": 82
+       "stazeni": 83
       }
      ]
     }
@@ -3144,7 +3144,7 @@ window.SPSTEAM = {
    "platformy": [
     "Windows"
    ],
-   "stazeni": 82,
+   "stazeni": 83,
    "recenze": [
     {
      "role": "hrac",
@@ -3393,21 +3393,21 @@ window.SPSTEAM = {
       "velikost": 47297641,
       "url": "https://github.com/Dostalj25/2.ep-sk1-25-monitor-aktivity/releases/download/app/MonitorAktivity.exe",
       "platforma": "Windows",
-      "stazeni": 76
+      "stazeni": 77
      },
      {
       "jmeno": "Monitor.aktivity.Apple.Silicon.app.zip",
       "velikost": 45409258,
       "url": "https://github.com/Dostalj25/2.ep-sk1-25-monitor-aktivity/releases/download/app/Monitor.aktivity.Apple.Silicon.app.zip",
       "platforma": "macOS",
-      "stazeni": 2
+      "stazeni": 3
      },
      {
       "jmeno": "Monitor.aktivity.Intel.app.zip",
       "velikost": 47182488,
       "url": "https://github.com/Dostalj25/2.ep-sk1-25-monitor-aktivity/releases/download/app/Monitor.aktivity.Intel.app.zip",
       "platforma": "macOS",
-      "stazeni": 2
+      "stazeni": 3
      }
     ]
    },
@@ -3424,21 +3424,21 @@ window.SPSTEAM = {
        "velikost": 47297641,
        "url": "https://github.com/Dostalj25/2.ep-sk1-25-monitor-aktivity/releases/download/app/MonitorAktivity.exe",
        "platforma": "Windows",
-       "stazeni": 76
+       "stazeni": 77
       },
       {
        "jmeno": "Monitor.aktivity.Apple.Silicon.app.zip",
        "velikost": 45409258,
        "url": "https://github.com/Dostalj25/2.ep-sk1-25-monitor-aktivity/releases/download/app/Monitor.aktivity.Apple.Silicon.app.zip",
        "platforma": "macOS",
-       "stazeni": 2
+       "stazeni": 3
       },
       {
        "jmeno": "Monitor.aktivity.Intel.app.zip",
        "velikost": 47182488,
        "url": "https://github.com/Dostalj25/2.ep-sk1-25-monitor-aktivity/releases/download/app/Monitor.aktivity.Intel.app.zip",
        "platforma": "macOS",
-       "stazeni": 2
+       "stazeni": 3
       }
      ]
     }
@@ -3447,7 +3447,7 @@ window.SPSTEAM = {
     "Windows",
     "macOS"
    ],
-   "stazeni": 80,
+   "stazeni": 83,
    "recenze": [
     {
      "role": "hrac",
@@ -3696,7 +3696,7 @@ window.SPSTEAM = {
       "velikost": 12517630,
       "url": "https://github.com/kabrtj25/deskBuddy/releases/download/v1.0.0/deskBuddy.exe",
       "platforma": "Windows",
-      "stazeni": 104
+      "stazeni": 105
      }
     ]
    },
@@ -3713,7 +3713,7 @@ window.SPSTEAM = {
        "velikost": 12517630,
        "url": "https://github.com/kabrtj25/deskBuddy/releases/download/v1.0.0/deskBuddy.exe",
        "platforma": "Windows",
-       "stazeni": 104
+       "stazeni": 105
       }
      ]
     }
@@ -3721,7 +3721,7 @@ window.SPSTEAM = {
    "platformy": [
     "Windows"
    ],
-   "stazeni": 104,
+   "stazeni": 105,
    "recenze": [
     {
      "role": "hrac",
@@ -3962,7 +3962,7 @@ window.SPSTEAM = {
       "velikost": 9901060,
       "url": "https://github.com/lorencm25/logaritmy/releases/download/2.0.1/Logaritmy.zip",
       "platforma": "Windows",
-      "stazeni": 0
+      "stazeni": 2
      }
     ]
    },
@@ -3979,7 +3979,7 @@ window.SPSTEAM = {
        "velikost": 9901060,
        "url": "https://github.com/lorencm25/logaritmy/releases/download/2.0.1/Logaritmy.zip",
        "platforma": "Windows",
-       "stazeni": 0
+       "stazeni": 2
       }
      ]
     }
@@ -3987,7 +3987,7 @@ window.SPSTEAM = {
    "platformy": [
     "Windows"
    ],
-   "stazeni": 0,
+   "stazeni": 2,
    "recenze": [
     {
      "role": "autor",
@@ -4224,14 +4224,14 @@ window.SPSTEAM = {
       "velikost": 13182428,
       "url": "https://github.com/svobodam25/meme_tycoon/releases/download/1.1.0/MemeTycoon-windows-x64.zip",
       "platforma": "Windows",
-      "stazeni": 29
+      "stazeni": 30
      },
      {
       "jmeno": "MemeTycoon.exe",
       "velikost": 13384341,
       "url": "https://github.com/svobodam25/meme_tycoon/releases/download/1.1.0/MemeTycoon.exe",
       "platforma": "Windows",
-      "stazeni": 4
+      "stazeni": 6
      }
     ]
    },
@@ -4248,14 +4248,14 @@ window.SPSTEAM = {
        "velikost": 13182428,
        "url": "https://github.com/svobodam25/meme_tycoon/releases/download/1.1.0/MemeTycoon-windows-x64.zip",
        "platforma": "Windows",
-       "stazeni": 29
+       "stazeni": 30
       },
       {
        "jmeno": "MemeTycoon.exe",
        "velikost": 13384341,
        "url": "https://github.com/svobodam25/meme_tycoon/releases/download/1.1.0/MemeTycoon.exe",
        "platforma": "Windows",
-       "stazeni": 4
+       "stazeni": 6
       }
      ]
     },
@@ -4271,14 +4271,14 @@ window.SPSTEAM = {
        "velikost": 13175956,
        "url": "https://github.com/svobodam25/meme_tycoon/releases/download/1.0.0/MemeTycoon-windows-x64.zip",
        "platforma": "Windows",
-       "stazeni": 96
+       "stazeni": 97
       },
       {
        "jmeno": "MemeTycoon.exe",
        "velikost": 13378032,
        "url": "https://github.com/svobodam25/meme_tycoon/releases/download/1.0.0/MemeTycoon.exe",
        "platforma": "Windows",
-       "stazeni": 13
+       "stazeni": 14
       }
      ]
     }
@@ -4286,7 +4286,7 @@ window.SPSTEAM = {
    "platformy": [
     "Windows"
    ],
-   "stazeni": 142,
+   "stazeni": 147,
    "recenze": [
     {
      "role": "hrac",
@@ -4577,14 +4577,14 @@ window.SPSTEAM = {
       "velikost": 9475903,
       "url": "https://github.com/svobodam25/fuelradar/releases/download/1.1.0/FuelRadar-1.1.0-windows-x64.zip",
       "platforma": "Windows",
-      "stazeni": 99
+      "stazeni": 100
      },
      {
       "jmeno": "FuelRadar.exe",
       "velikost": 9738569,
       "url": "https://github.com/svobodam25/fuelradar/releases/download/1.1.0/FuelRadar.exe",
       "platforma": "Windows",
-      "stazeni": 11
+      "stazeni": 12
      }
     ]
    },
@@ -4601,14 +4601,14 @@ window.SPSTEAM = {
        "velikost": 9475903,
        "url": "https://github.com/svobodam25/fuelradar/releases/download/1.1.0/FuelRadar-1.1.0-windows-x64.zip",
        "platforma": "Windows",
-       "stazeni": 99
+       "stazeni": 100
       },
       {
        "jmeno": "FuelRadar.exe",
        "velikost": 9738569,
        "url": "https://github.com/svobodam25/fuelradar/releases/download/1.1.0/FuelRadar.exe",
        "platforma": "Windows",
-       "stazeni": 11
+       "stazeni": 12
       }
      ]
     },
@@ -4624,7 +4624,7 @@ window.SPSTEAM = {
        "velikost": 9736593,
        "url": "https://github.com/svobodam25/fuelradar/releases/download/1.0.0/FuelRadar.exe",
        "platforma": "Windows",
-       "stazeni": 83
+       "stazeni": 84
       }
      ]
     }
@@ -4632,7 +4632,7 @@ window.SPSTEAM = {
    "platformy": [
     "Windows"
    ],
-   "stazeni": 193,
+   "stazeni": 196,
    "recenze": [
     {
      "role": "hrac",
@@ -4840,7 +4840,7 @@ window.SPSTEAM = {
       "velikost": 14699758,
       "url": "https://github.com/pavliqqqqqq/Piskvarky/releases/download/z%C3%A1%C5%99ivky/net8.0.zip",
       "platforma": "Windows",
-      "stazeni": 22
+      "stazeni": 23
      }
     ]
    },
@@ -4857,7 +4857,7 @@ window.SPSTEAM = {
        "velikost": 14699758,
        "url": "https://github.com/pavliqqqqqq/Piskvarky/releases/download/z%C3%A1%C5%99ivky/net8.0.zip",
        "platforma": "Windows",
-       "stazeni": 22
+       "stazeni": 23
       }
      ]
     },
@@ -4873,7 +4873,7 @@ window.SPSTEAM = {
        "velikost": 14702526,
        "url": "https://github.com/pavliqqqqqq/Piskvarky/releases/download/win/Piskvorky.windejs.edisn.zip",
        "platforma": "Windows",
-       "stazeni": 103
+       "stazeni": 104
       }
      ]
     },
@@ -4889,7 +4889,7 @@ window.SPSTEAM = {
        "velikost": 14667553,
        "url": "https://github.com/pavliqqqqqq/Piskvarky/releases/download/BAGR/BAGR.zip",
        "platforma": "Windows",
-       "stazeni": 91
+       "stazeni": 92
       }
      ]
     }
@@ -4897,7 +4897,7 @@ window.SPSTEAM = {
    "platformy": [
     "Windows"
    ],
-   "stazeni": 216,
+   "stazeni": 219,
    "recenze": [
     {
      "role": "hrac",
@@ -5107,7 +5107,7 @@ window.SPSTEAM = {
       "velikost": 47430026,
       "url": "https://github.com/mprusek25/documents-please/releases/download/win/document-please-windows.zip",
       "platforma": "Windows",
-      "stazeni": 109
+      "stazeni": 110
      }
     ]
    },
@@ -5124,7 +5124,7 @@ window.SPSTEAM = {
        "velikost": 47430026,
        "url": "https://github.com/mprusek25/documents-please/releases/download/win/document-please-windows.zip",
        "platforma": "Windows",
-       "stazeni": 109
+       "stazeni": 110
       }
      ]
     }
@@ -5132,7 +5132,7 @@ window.SPSTEAM = {
    "platformy": [
     "Windows"
    ],
-   "stazeni": 109,
+   "stazeni": 110,
    "recenze": [
     {
      "role": "hrac",
@@ -5356,7 +5356,7 @@ window.SPSTEAM = {
       "velikost": 46586697,
       "url": "https://github.com/TBprokop25/Z04---GTA1/releases/download/v1.6/ChaosCity-win-x64.zip",
       "platforma": "Windows",
-      "stazeni": 50
+      "stazeni": 70
      }
     ]
    },
@@ -5373,7 +5373,7 @@ window.SPSTEAM = {
        "velikost": 46586697,
        "url": "https://github.com/TBprokop25/Z04---GTA1/releases/download/v1.6/ChaosCity-win-x64.zip",
        "platforma": "Windows",
-       "stazeni": 50
+       "stazeni": 70
       }
      ]
     },
@@ -5389,7 +5389,7 @@ window.SPSTEAM = {
        "velikost": 47189886,
        "url": "https://github.com/TBprokop25/Z04---GTA1/releases/download/v1.5/ChaosCity-win-x64.zip",
        "platforma": "Windows",
-       "stazeni": 60
+       "stazeni": 61
       }
      ]
     },
@@ -5405,7 +5405,7 @@ window.SPSTEAM = {
        "velikost": 45179148,
        "url": "https://github.com/TBprokop25/Z04---GTA1/releases/download/v1.4/ChaosCity-win-x64.zip",
        "platforma": "Windows",
-       "stazeni": 80
+       "stazeni": 81
       }
      ]
     },
@@ -5421,7 +5421,7 @@ window.SPSTEAM = {
        "velikost": 45375752,
        "url": "https://github.com/TBprokop25/Z04---GTA1/releases/download/v1.3/ChaosCity-win-x64.zip",
        "platforma": "Windows",
-       "stazeni": 78
+       "stazeni": 79
       }
      ]
     },
@@ -5437,7 +5437,7 @@ window.SPSTEAM = {
        "velikost": 39194794,
        "url": "https://github.com/TBprokop25/Z04---GTA1/releases/download/v1.1/ChaosCity-win-x64.zip",
        "platforma": "Windows",
-       "stazeni": 94
+       "stazeni": 95
       }
      ]
     },
@@ -5453,63 +5453,63 @@ window.SPSTEAM = {
        "velikost": 24,
        "url": "https://github.com/TBprokop25/Z04---GTA1/releases/download/1/default.gitignore",
        "platforma": null,
-       "stazeni": 1
+       "stazeni": 2
       },
       {
        "jmeno": "Entities.cs",
        "velikost": 7463,
        "url": "https://github.com/TBprokop25/Z04---GTA1/releases/download/1/Entities.cs",
        "platforma": null,
-       "stazeni": 1
+       "stazeni": 2
       },
       {
        "jmeno": "Game.cs",
        "velikost": 71796,
        "url": "https://github.com/TBprokop25/Z04---GTA1/releases/download/1/Game.cs",
        "platforma": null,
-       "stazeni": 1
+       "stazeni": 2
       },
       {
        "jmeno": "LICENSE",
        "velikost": 1093,
        "url": "https://github.com/TBprokop25/Z04---GTA1/releases/download/1/LICENSE",
        "platforma": null,
-       "stazeni": 1
+       "stazeni": 2
       },
       {
        "jmeno": "Program.cs",
        "velikost": 395,
        "url": "https://github.com/TBprokop25/Z04---GTA1/releases/download/1/Program.cs",
        "platforma": null,
-       "stazeni": 1
+       "stazeni": 2
       },
       {
        "jmeno": "publish.bat",
        "velikost": 468,
        "url": "https://github.com/TBprokop25/Z04---GTA1/releases/download/1/publish.bat",
        "platforma": null,
-       "stazeni": 1
+       "stazeni": 2
       },
       {
        "jmeno": "publish.sh",
        "velikost": 419,
        "url": "https://github.com/TBprokop25/Z04---GTA1/releases/download/1/publish.sh",
        "platforma": null,
-       "stazeni": 1
+       "stazeni": 2
       },
       {
        "jmeno": "README.md",
        "velikost": 1020,
        "url": "https://github.com/TBprokop25/Z04---GTA1/releases/download/1/README.md",
        "platforma": null,
-       "stazeni": 1
+       "stazeni": 2
       },
       {
        "jmeno": "World.cs",
        "velikost": 14053,
        "url": "https://github.com/TBprokop25/Z04---GTA1/releases/download/1/World.cs",
        "platforma": null,
-       "stazeni": 1
+       "stazeni": 2
       }
      ]
     }
@@ -5517,7 +5517,7 @@ window.SPSTEAM = {
    "platformy": [
     "Windows"
    ],
-   "stazeni": 371,
+   "stazeni": 404,
    "recenze": [
     {
      "role": "hrac",
@@ -5844,7 +5844,7 @@ window.SPSTEAM = {
       "velikost": 26492744,
       "url": "https://github.com/Vanousek29/waterflow/releases/download/v.1.0.2/VodniHra.exe",
       "platforma": "Windows",
-      "stazeni": 76
+      "stazeni": 85
      }
     ]
    },
@@ -5861,7 +5861,7 @@ window.SPSTEAM = {
        "velikost": 26492744,
        "url": "https://github.com/Vanousek29/waterflow/releases/download/v.1.0.2/VodniHra.exe",
        "platforma": "Windows",
-       "stazeni": 76
+       "stazeni": 85
       }
      ]
     },
@@ -5877,7 +5877,7 @@ window.SPSTEAM = {
        "velikost": 26489504,
        "url": "https://github.com/Vanousek29/waterflow/releases/download/v.1.0.1/VodniHra.exe",
        "platforma": "Windows",
-       "stazeni": 99
+       "stazeni": 100
       }
      ]
     },
@@ -5893,7 +5893,7 @@ window.SPSTEAM = {
    "platformy": [
     "Windows"
    ],
-   "stazeni": 175,
+   "stazeni": 185,
    "recenze": [
     {
      "role": "hrac",
@@ -6159,7 +6159,7 @@ window.SPSTEAM = {
       "velikost": 8323270,
       "url": "https://github.com/FoxikCode/Hra-konzole/releases/download/hra2/MechovaHra.exe",
       "platforma": "Windows",
-      "stazeni": 50
+      "stazeni": 51
      }
     ]
    },
@@ -6176,7 +6176,7 @@ window.SPSTEAM = {
        "velikost": 8323270,
        "url": "https://github.com/FoxikCode/Hra-konzole/releases/download/hra2/MechovaHra.exe",
        "platforma": "Windows",
-       "stazeni": 50
+       "stazeni": 51
       }
      ]
     },
@@ -6192,7 +6192,7 @@ window.SPSTEAM = {
        "velikost": 7327228,
        "url": "https://github.com/FoxikCode/Hra-konzole/releases/download/v1.0.0/MechovaHra.exe",
        "platforma": "Windows",
-       "stazeni": 97
+       "stazeni": 98
       }
      ]
     },
@@ -6216,7 +6216,7 @@ window.SPSTEAM = {
    "platformy": [
     "Windows"
    ],
-   "stazeni": 147,
+   "stazeni": 149,
    "recenze": [
     {
      "role": "hrac",
@@ -6464,7 +6464,7 @@ window.SPSTEAM = {
       "velikost": 11479126,
       "url": "https://github.com/StepanSitina/To-do-list/releases/download/V1.0.2/To-do.list.exe",
       "platforma": "Windows",
-      "stazeni": 23
+      "stazeni": 24
      }
     ]
    },
@@ -6481,7 +6481,7 @@ window.SPSTEAM = {
        "velikost": 11479126,
        "url": "https://github.com/StepanSitina/To-do-list/releases/download/V1.0.2/To-do.list.exe",
        "platforma": "Windows",
-       "stazeni": 23
+       "stazeni": 24
       }
      ]
     },
@@ -6497,7 +6497,7 @@ window.SPSTEAM = {
        "velikost": 11482066,
        "url": "https://github.com/StepanSitina/To-do-list/releases/download/v1.0.0/To-do.list.exe",
        "platforma": "Windows",
-       "stazeni": 99
+       "stazeni": 100
       }
      ]
     },
@@ -6513,7 +6513,7 @@ window.SPSTEAM = {
    "platformy": [
     "Windows"
    ],
-   "stazeni": 122,
+   "stazeni": 124,
    "recenze": [
     {
      "role": "hrac",
@@ -6740,21 +6740,21 @@ window.SPSTEAM = {
       "velikost": 35484176,
       "url": "https://github.com/pjentakf25/penalty-shootouts-/releases/download/v1.1.0/PenaltyShootout-mac-apple-silicon.zip",
       "platforma": "macOS",
-      "stazeni": 6
+      "stazeni": 9
      },
      {
       "jmeno": "PenaltyShootout-mac-intel.zip",
       "velikost": 37378437,
       "url": "https://github.com/pjentakf25/penalty-shootouts-/releases/download/v1.1.0/PenaltyShootout-mac-intel.zip",
       "platforma": "macOS",
-      "stazeni": 2
+      "stazeni": 4
      },
      {
       "jmeno": "PenaltyShootout-win-x64.zip",
       "velikost": 37134450,
       "url": "https://github.com/pjentakf25/penalty-shootouts-/releases/download/v1.1.0/PenaltyShootout-win-x64.zip",
       "platforma": "Windows",
-      "stazeni": 3
+      "stazeni": 4
      }
     ]
    },
@@ -6771,21 +6771,21 @@ window.SPSTEAM = {
        "velikost": 35484176,
        "url": "https://github.com/pjentakf25/penalty-shootouts-/releases/download/v1.1.0/PenaltyShootout-mac-apple-silicon.zip",
        "platforma": "macOS",
-       "stazeni": 6
+       "stazeni": 9
       },
       {
        "jmeno": "PenaltyShootout-mac-intel.zip",
        "velikost": 37378437,
        "url": "https://github.com/pjentakf25/penalty-shootouts-/releases/download/v1.1.0/PenaltyShootout-mac-intel.zip",
        "platforma": "macOS",
-       "stazeni": 2
+       "stazeni": 4
       },
       {
        "jmeno": "PenaltyShootout-win-x64.zip",
        "velikost": 37134450,
        "url": "https://github.com/pjentakf25/penalty-shootouts-/releases/download/v1.1.0/PenaltyShootout-win-x64.zip",
        "platforma": "Windows",
-       "stazeni": 3
+       "stazeni": 4
       }
      ]
     },
@@ -6801,7 +6801,7 @@ window.SPSTEAM = {
        "velikost": 36965483,
        "url": "https://github.com/pjentakf25/penalty-shootouts-/releases/download/v1.0.0/win-x64.zip",
        "platforma": "Windows",
-       "stazeni": 104
+       "stazeni": 105
       }
      ]
     }
@@ -6810,7 +6810,7 @@ window.SPSTEAM = {
     "Windows",
     "macOS"
    ],
-   "stazeni": 115,
+   "stazeni": 122,
    "recenze": [
     {
      "role": "hrac",
@@ -7047,28 +7047,28 @@ window.SPSTEAM = {
       "velikost": 37721467,
       "url": "https://github.com/pjentakf25/daily-hry-tracker-/releases/download/v1.1.0/DailyHryTracker-linux-x64.zip",
       "platforma": "Linux",
-      "stazeni": 95
+      "stazeni": 96
      },
      {
       "jmeno": "DailyHryTracker-osx-arm64.zip",
       "velikost": 35958936,
       "url": "https://github.com/pjentakf25/daily-hry-tracker-/releases/download/v1.1.0/DailyHryTracker-osx-arm64.zip",
       "platforma": "macOS",
-      "stazeni": 4
+      "stazeni": 5
      },
      {
       "jmeno": "DailyHryTracker-osx-x64.zip",
       "velikost": 37862947,
       "url": "https://github.com/pjentakf25/daily-hry-tracker-/releases/download/v1.1.0/DailyHryTracker-osx-x64.zip",
       "platforma": "macOS",
-      "stazeni": 3
+      "stazeni": 4
      },
      {
       "jmeno": "DailyHryTracker-win-x64.zip",
       "velikost": 37701918,
       "url": "https://github.com/pjentakf25/daily-hry-tracker-/releases/download/v1.1.0/DailyHryTracker-win-x64.zip",
       "platforma": "Windows",
-      "stazeni": 14
+      "stazeni": 15
      }
     ]
    },
@@ -7085,28 +7085,28 @@ window.SPSTEAM = {
        "velikost": 37721467,
        "url": "https://github.com/pjentakf25/daily-hry-tracker-/releases/download/v1.1.0/DailyHryTracker-linux-x64.zip",
        "platforma": "Linux",
-       "stazeni": 95
+       "stazeni": 96
       },
       {
        "jmeno": "DailyHryTracker-osx-arm64.zip",
        "velikost": 35958936,
        "url": "https://github.com/pjentakf25/daily-hry-tracker-/releases/download/v1.1.0/DailyHryTracker-osx-arm64.zip",
        "platforma": "macOS",
-       "stazeni": 4
+       "stazeni": 5
       },
       {
        "jmeno": "DailyHryTracker-osx-x64.zip",
        "velikost": 37862947,
        "url": "https://github.com/pjentakf25/daily-hry-tracker-/releases/download/v1.1.0/DailyHryTracker-osx-x64.zip",
        "platforma": "macOS",
-       "stazeni": 3
+       "stazeni": 4
       },
       {
        "jmeno": "DailyHryTracker-win-x64.zip",
        "velikost": 37701918,
        "url": "https://github.com/pjentakf25/daily-hry-tracker-/releases/download/v1.1.0/DailyHryTracker-win-x64.zip",
        "platforma": "Windows",
-       "stazeni": 14
+       "stazeni": 15
       }
      ]
     },
@@ -7122,28 +7122,28 @@ window.SPSTEAM = {
        "velikost": 37276175,
        "url": "https://github.com/pjentakf25/daily-hry-tracker-/releases/download/v1.0.0/DailyHryTracker-linux-x64.zip",
        "platforma": "Linux",
-       "stazeni": 83
+       "stazeni": 84
       },
       {
        "jmeno": "DailyHryTracker-osx-arm64.zip",
        "velikost": 35456381,
        "url": "https://github.com/pjentakf25/daily-hry-tracker-/releases/download/v1.0.0/DailyHryTracker-osx-arm64.zip",
        "platforma": "macOS",
-       "stazeni": 3
+       "stazeni": 4
       },
       {
        "jmeno": "DailyHryTracker-osx-x64.zip",
        "velikost": 37347784,
        "url": "https://github.com/pjentakf25/daily-hry-tracker-/releases/download/v1.0.0/DailyHryTracker-osx-x64.zip",
        "platforma": "macOS",
-       "stazeni": 2
+       "stazeni": 3
       },
       {
        "jmeno": "DailyHryTracker-win-x64.zip",
        "velikost": 37110269,
        "url": "https://github.com/pjentakf25/daily-hry-tracker-/releases/download/v1.0.0/DailyHryTracker-win-x64.zip",
        "platforma": "Windows",
-       "stazeni": 5
+       "stazeni": 6
       }
      ]
     }
@@ -7153,7 +7153,7 @@ window.SPSTEAM = {
     "Windows",
     "macOS"
    ],
-   "stazeni": 209,
+   "stazeni": 217,
    "recenze": [
     {
      "role": "hrac",
@@ -7386,7 +7386,7 @@ window.SPSTEAM = {
       "velikost": 124698503,
       "url": "https://github.com/svadlakr25/Mistotify/releases/download/1.0.0.1/mistofy.2.zip",
       "platforma": "Windows",
-      "stazeni": 51
+      "stazeni": 52
      }
     ]
    },
@@ -7403,7 +7403,7 @@ window.SPSTEAM = {
        "velikost": 124698503,
        "url": "https://github.com/svadlakr25/Mistotify/releases/download/1.0.0.1/mistofy.2.zip",
        "platforma": "Windows",
-       "stazeni": 51
+       "stazeni": 52
       }
      ]
     },
@@ -7419,7 +7419,7 @@ window.SPSTEAM = {
        "velikost": 50297578,
        "url": "https://github.com/svadlakr25/Mistotify/releases/download/verze_1.0.0.0/mistofy.zip",
        "platforma": "Windows",
-       "stazeni": 94
+       "stazeni": 95
       }
      ]
     }
@@ -7427,7 +7427,7 @@ window.SPSTEAM = {
    "platformy": [
     "Windows"
    ],
-   "stazeni": 145,
+   "stazeni": 147,
    "recenze": [
     {
      "role": "hrac",
@@ -7719,7 +7719,7 @@ window.SPSTEAM = {
       "velikost": 46005828,
       "url": "https://github.com/stiburekf25/minecraft_2D_projekt/releases/download/v2/Minecraft_exe.zip",
       "platforma": "Windows",
-      "stazeni": 19
+      "stazeni": 21
      }
     ]
    },
@@ -7736,7 +7736,7 @@ window.SPSTEAM = {
        "velikost": 46005828,
        "url": "https://github.com/stiburekf25/minecraft_2D_projekt/releases/download/v2/Minecraft_exe.zip",
        "platforma": "Windows",
-       "stazeni": 19
+       "stazeni": 21
       }
      ]
     },
@@ -7752,7 +7752,7 @@ window.SPSTEAM = {
        "velikost": 50063958,
        "url": "https://github.com/stiburekf25/minecraft_2D_projekt/releases/download/v1/Minecraft_2D.zip",
        "platforma": "Windows",
-       "stazeni": 98
+       "stazeni": 99
       }
      ]
     }
@@ -7760,7 +7760,7 @@ window.SPSTEAM = {
    "platformy": [
     "Windows"
    ],
-   "stazeni": 117,
+   "stazeni": 120,
    "recenze": [
     {
      "role": "hrac",
@@ -8002,7 +8002,7 @@ window.SPSTEAM = {
       "velikost": 53436870,
       "url": "https://github.com/vitm25/Simulator-cisteni-vzduchu/releases/download/v1.1.0/SimulatorCisteniVzduchu.exe",
       "platforma": "Windows",
-      "stazeni": 40
+      "stazeni": 55
      }
     ]
    },
@@ -8019,7 +8019,7 @@ window.SPSTEAM = {
        "velikost": 53436870,
        "url": "https://github.com/vitm25/Simulator-cisteni-vzduchu/releases/download/v1.1.0/SimulatorCisteniVzduchu.exe",
        "platforma": "Windows",
-       "stazeni": 40
+       "stazeni": 55
       }
      ]
     },
@@ -8035,7 +8035,7 @@ window.SPSTEAM = {
        "velikost": 53423009,
        "url": "https://github.com/vitm25/Simulator-cisteni-vzduchu/releases/download/v1.0.0/SimulatorCisteniVzduchu.exe",
        "platforma": "Windows",
-       "stazeni": 104
+       "stazeni": 105
       }
      ]
     }
@@ -8043,7 +8043,7 @@ window.SPSTEAM = {
    "platformy": [
     "Windows"
    ],
-   "stazeni": 144,
+   "stazeni": 160,
    "recenze": [
     {
      "role": "hrac",
@@ -8261,7 +8261,7 @@ window.SPSTEAM = {
       "velikost": 13995366,
       "url": "https://github.com/Kykyn-coding/bici-upgrader/releases/download/v.1.0.1/DrumTycoon.exe",
       "platforma": "Windows",
-      "stazeni": 83
+      "stazeni": 85
      }
     ]
    },
@@ -8278,7 +8278,7 @@ window.SPSTEAM = {
        "velikost": 13995366,
        "url": "https://github.com/Kykyn-coding/bici-upgrader/releases/download/v.1.0.1/DrumTycoon.exe",
        "platforma": "Windows",
-       "stazeni": 83
+       "stazeni": 85
       }
      ]
     },
@@ -8294,7 +8294,7 @@ window.SPSTEAM = {
    "platformy": [
     "Windows"
    ],
-   "stazeni": 83,
+   "stazeni": 85,
    "recenze": [
     {
      "role": "hrac",
@@ -8518,7 +8518,7 @@ window.SPSTEAM = {
       "velikost": 65254366,
       "url": "https://github.com/senkyr/spsteam/releases/download/projekt-2ep-t01-1.0.0/Mistwatch.exe",
       "platforma": "Windows",
-      "stazeni": 0
+      "stazeni": 3
      }
     ]
    },
@@ -8535,7 +8535,7 @@ window.SPSTEAM = {
        "velikost": 65254366,
        "url": "https://github.com/senkyr/spsteam/releases/download/projekt-2ep-t01-1.0.0/Mistwatch.exe",
        "platforma": "Windows",
-       "stazeni": 0
+       "stazeni": 3
       }
      ]
     }
@@ -8543,7 +8543,7 @@ window.SPSTEAM = {
    "platformy": [
     "Windows"
    ],
-   "stazeni": 0,
+   "stazeni": 3,
    "recenze": [],
    "hodnoceni": null,
    "pocet_hodnoceni": 0,
@@ -8582,7 +8582,7 @@ window.SPSTEAM = {
       "velikost": 22318536,
       "url": "https://github.com/senkyr/spsteam/releases/download/projekt-2ep-t03-v1.0.0/UrbanValley-windows.exe",
       "platforma": "Windows",
-      "stazeni": 0
+      "stazeni": 8
      }
     ]
    },
@@ -8599,7 +8599,7 @@ window.SPSTEAM = {
        "velikost": 22318536,
        "url": "https://github.com/senkyr/spsteam/releases/download/projekt-2ep-t03-v1.0.0/UrbanValley-windows.exe",
        "platforma": "Windows",
-       "stazeni": 0
+       "stazeni": 8
       }
      ]
     }
@@ -8607,7 +8607,7 @@ window.SPSTEAM = {
    "platformy": [
     "Windows"
    ],
-   "stazeni": 0,
+   "stazeni": 8,
    "recenze": [],
    "hodnoceni": null,
    "pocet_hodnoceni": 0,
@@ -8646,7 +8646,7 @@ window.SPSTEAM = {
       "velikost": 38116591,
       "url": "https://github.com/senkyr/spsteam/releases/download/projekt-2ep-t04-v0.1.1/Total-Krieg-windows.zip",
       "platforma": "Windows",
-      "stazeni": 0
+      "stazeni": 4
      }
     ]
    },
@@ -8663,7 +8663,7 @@ window.SPSTEAM = {
        "velikost": 38116591,
        "url": "https://github.com/senkyr/spsteam/releases/download/projekt-2ep-t04-v0.1.1/Total-Krieg-windows.zip",
        "platforma": "Windows",
-       "stazeni": 0
+       "stazeni": 4
       }
      ]
     }
@@ -8671,7 +8671,7 @@ window.SPSTEAM = {
    "platformy": [
     "Windows"
    ],
-   "stazeni": 0,
+   "stazeni": 4,
    "recenze": [],
    "hodnoceni": null,
    "pocet_hodnoceni": 0,
@@ -8710,7 +8710,7 @@ window.SPSTEAM = {
       "velikost": 528884016,
       "url": "https://github.com/senkyr/spsteam/releases/download/projekt-2ep-t10-v1/HotelTheFloorBelow.exe",
       "platforma": "Windows",
-      "stazeni": 0
+      "stazeni": 6
      }
     ]
    },
@@ -8727,7 +8727,7 @@ window.SPSTEAM = {
        "velikost": 528884016,
        "url": "https://github.com/senkyr/spsteam/releases/download/projekt-2ep-t10-v1/HotelTheFloorBelow.exe",
        "platforma": "Windows",
-       "stazeni": 0
+       "stazeni": 6
       }
      ]
     }
@@ -8735,7 +8735,7 @@ window.SPSTEAM = {
    "platformy": [
     "Windows"
    ],
-   "stazeni": 0,
+   "stazeni": 6,
    "recenze": [],
    "hodnoceni": null,
    "pocet_hodnoceni": 0,
@@ -8774,7 +8774,7 @@ window.SPSTEAM = {
       "velikost": 112130893,
       "url": "https://github.com/senkyr/spsteam/releases/download/projekt-2ep-t11-1.0/Football-Manager.exe",
       "platforma": "Windows",
-      "stazeni": 0
+      "stazeni": 4
      }
     ]
    },
@@ -8791,7 +8791,7 @@ window.SPSTEAM = {
        "velikost": 112130893,
        "url": "https://github.com/senkyr/spsteam/releases/download/projekt-2ep-t11-1.0/Football-Manager.exe",
        "platforma": "Windows",
-       "stazeni": 0
+       "stazeni": 4
       }
      ]
     }
@@ -8799,7 +8799,7 @@ window.SPSTEAM = {
    "platformy": [
     "Windows"
    ],
-   "stazeni": 0,
+   "stazeni": 4,
    "recenze": [],
    "hodnoceni": null,
    "pocet_hodnoceni": 0,
@@ -8838,7 +8838,7 @@ window.SPSTEAM = {
       "velikost": 552230506,
       "url": "https://github.com/senkyr/spsteam/releases/download/projekt-2ep-t13-v1.0.0/EverHollow-windows.zip",
       "platforma": "Windows",
-      "stazeni": 0
+      "stazeni": 8
      }
     ]
    },
@@ -8855,7 +8855,7 @@ window.SPSTEAM = {
        "velikost": 552230506,
        "url": "https://github.com/senkyr/spsteam/releases/download/projekt-2ep-t13-v1.0.0/EverHollow-windows.zip",
        "platforma": "Windows",
-       "stazeni": 0
+       "stazeni": 8
       }
      ]
     }
@@ -8863,7 +8863,7 @@ window.SPSTEAM = {
    "platformy": [
     "Windows"
    ],
-   "stazeni": 0,
+   "stazeni": 8,
    "recenze": [],
    "hodnoceni": null,
    "pocet_hodnoceni": 0,
@@ -8891,16 +8891,16 @@ window.SPSTEAM = {
    "repo": null,
    "popis": "Desktopový školní informační systém: známky s váženým průměrem a rozvrh pro učitele i studenty, data na serveru.",
    "release": {
-    "tag": "Windows",
-    "jmeno": "EduBoard 1.0.0.",
-    "datum": "2026-12-17T07:34:08Z",
+    "tag": "v1.0.0",
+    "jmeno": "v1.0.0",
+    "datum": "2026-12-18T09:05:54Z",
     "url": null,
-    "poznamky": "Je to lepší než Bakaláři, které stále nefungují.",
+    "poznamky": "",
     "soubory": [
      {
       "jmeno": "EduBoard.exe",
-      "velikost": 34404690,
-      "url": "https://github.com/senkyr/spsteam/releases/download/projekt-2ep-t14-Windows/EduBoard.exe",
+      "velikost": 34407133,
+      "url": "https://github.com/senkyr/spsteam/releases/download/projekt-2ep-t14-v1.0.0/EduBoard.exe",
       "platforma": "Windows",
       "stazeni": 0
      }
@@ -8908,16 +8908,16 @@ window.SPSTEAM = {
    },
    "releasy": [
     {
-     "tag": "Windows",
-     "jmeno": "EduBoard 1.0.0.",
-     "datum": "2026-12-17T07:34:08Z",
+     "tag": "v1.0.0",
+     "jmeno": "v1.0.0",
+     "datum": "2026-12-18T09:05:54Z",
      "url": null,
-     "poznamky": "Je to lepší než Bakaláři, které stále nefungují.",
+     "poznamky": "",
      "soubory": [
       {
        "jmeno": "EduBoard.exe",
-       "velikost": 34404690,
-       "url": "https://github.com/senkyr/spsteam/releases/download/projekt-2ep-t14-Windows/EduBoard.exe",
+       "velikost": 34407133,
+       "url": "https://github.com/senkyr/spsteam/releases/download/projekt-2ep-t14-v1.0.0/EduBoard.exe",
        "platforma": "Windows",
        "stazeni": 0
       }
