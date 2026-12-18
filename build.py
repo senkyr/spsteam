@@ -87,7 +87,7 @@ POLOLETI = {
     "projekt-2ep-t13": ("v1.0.0", "EverHollow", "hra", "plošinovka", "🌲",
                         "Plošinovka s pixel-artovou atmosférou: hledej klíče k dalším levelům, sbírej "
                         "mince na vybavení a poraž bosse."),
-    "projekt-2ep-t14": ("v1.0.0", "EduBoard", "aplikace", "vzdělávání", "🎓",
+    "projekt-2ep-t14": ("v1.0.1", "EduBoard", "aplikace", "vzdělávání", "🎓",
                         "Desktopový školní informační systém: známky s váženým průměrem a rozvrh "
                         "pro učitele i studenty, data na serveru."),
 }
@@ -211,7 +211,19 @@ def poznamky_privatniho(telo):
     telo = re.sub(r"<img[^>]*>", "", telo or "").replace("\r\n", "\n").lstrip("﻿")
     radky = [r for r in telo.split("\n")
              if not re.search(r"Full Changelog|github\.com/" + PROJEKTY_ORG + "/", r)]
-    return "\n".join(radky).strip()
+    # Nadpis, pod kterým po vyřazení odkazů nic nezbylo (generované „What's Changed“), taky pryč.
+    def uroven(radek):
+        m = re.match(r"^\s*(#{1,6})\s", radek)
+        return len(m.group(1)) if m else 0
+
+    ponechat = []
+    for i, r in enumerate(radky):
+        if uroven(r):
+            dalsi = next((x for x in radky[i + 1:] if x.strip()), None)
+            if dalsi is None or 0 < uroven(dalsi) <= uroven(r):
+                continue
+        ponechat.append(r)
+    return "\n".join(ponechat).strip()
 
 
 def pololetni(tymy):

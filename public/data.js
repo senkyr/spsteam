@@ -1,5 +1,5 @@
 window.SPSTEAM = {
- "vygenerovano": "2026-12-18T09:11:21+00:00",
+ "vygenerovano": "2026-12-18T09:36:05+00:00",
  "doporucene": [
   "simulator-cisteni-vzduchu"
  ],
@@ -8891,16 +8891,16 @@ window.SPSTEAM = {
    "repo": null,
    "popis": "Desktopový školní informační systém: známky s váženým průměrem a rozvrh pro učitele i studenty, data na serveru.",
    "release": {
-    "tag": "v1.0.0",
-    "jmeno": "v1.0.0",
-    "datum": "2026-12-18T09:05:54Z",
+    "tag": "v1.0.1",
+    "jmeno": "v1.0.1",
+    "datum": "2026-12-18T09:32:55Z",
     "url": null,
     "poznamky": "",
     "soubory": [
      {
       "jmeno": "EduBoard.exe",
-      "velikost": 34407133,
-      "url": "https://github.com/senkyr/spsteam/releases/download/projekt-2ep-t14-v1.0.0/EduBoard.exe",
+      "velikost": 34407999,
+      "url": "https://github.com/senkyr/spsteam/releases/download/projekt-2ep-t14-v1.0.1/EduBoard.exe",
       "platforma": "Windows",
       "stazeni": 0
      }
@@ -8908,16 +8908,16 @@ window.SPSTEAM = {
    },
    "releasy": [
     {
-     "tag": "v1.0.0",
-     "jmeno": "v1.0.0",
-     "datum": "2026-12-18T09:05:54Z",
+     "tag": "v1.0.1",
+     "jmeno": "v1.0.1",
+     "datum": "2026-12-18T09:32:55Z",
      "url": null,
      "poznamky": "",
      "soubory": [
       {
        "jmeno": "EduBoard.exe",
-       "velikost": 34407133,
-       "url": "https://github.com/senkyr/spsteam/releases/download/projekt-2ep-t14-v1.0.0/EduBoard.exe",
+       "velikost": 34407999,
+       "url": "https://github.com/senkyr/spsteam/releases/download/projekt-2ep-t14-v1.0.1/EduBoard.exe",
        "platforma": "Windows",
        "stazeni": 0
       }

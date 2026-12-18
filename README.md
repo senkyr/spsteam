@@ -18,7 +18,7 @@ filtr „Projekt“ v katalogu, štítek u karty). Dvojice, která už na webu j
 Repa `sps-trutnov-eps/projekt-2ep-tNN` jsou privátní, takže web na ně neodkazuje a soubory ke stažení nabízí ze
 **zrcadla**: release `<repo>-<tag>` ve veřejném repu `senkyr/spsteam` s přílohami původního releasu (`main.exe`
 z t11 přejmenovaný na `Football-Manager.exe`). Název, datum a poznámky releasu bere build z privátního repa (bez řádků
-s odkazy do něj), featury z pitche týmu v agendě (`Work/…/projekty/trida-2ep/zamer/`). Který release web ukazuje,
+s odkazy do něj a bez nadpisů, pod kterými tím nic nezbude), featury z pitche týmu v agendě (`Work/…/projekty/trida-2ep/zamer/`). Který release web ukazuje,
 drží tabulka `POLOLETI` v `build.py` (17. 12. 2026 nejnovější vydaný). Novější release se na web dostane jen tak,
 že se k němu nahraje zrcadlo a v `POLOLETI` se přepíše tag; chybějící zrcadlo build shodí.
 
